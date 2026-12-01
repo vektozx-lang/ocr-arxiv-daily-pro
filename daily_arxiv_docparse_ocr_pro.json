@@ -1,1 +1,286 @@
-[]
+[
+  {
+    "title": "SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation",
+    "arxiv_id": "2611.40413v1",
+    "link": "https://arxiv.org/abs/2611.40413v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40413v1",
+    "authors": [
+      "Haoyue Peng",
+      "Yuan Liu",
+      "Fanliang Hu",
+      "Lei Huang",
+      "Wenli Cai"
+    ],
+    "published": "2026-11-30T04:30:07Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+    "arxiv_id": "2611.41804v1",
+    "link": "https://arxiv.org/abs/2611.41804v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41804v1",
+    "authors": [
+      "Caio Theodoro",
+      "Matheus Theodoro"
+    ],
+    "published": "2026-11-30T18:22:51Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "AdaNav: Query-Adaptive Multi-Granularity Navigation for Long Document Understanding",
+    "arxiv_id": "2611.41129v1",
+    "link": "https://arxiv.org/abs/2611.41129v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41129v1",
+    "authors": [
+      "Yiming Xu",
+      "Eric López",
+      "Artemis Llabrés",
+      "Maximiliano Hormazábal",
+      "Ernest Valveny",
+      "Dimosthenis Karatzas"
+    ],
+    "published": "2026-11-30T13:05:50Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "Explaining Length Extrapolation Across Attention Architectures",
+    "arxiv_id": "2611.40623v1",
+    "link": "https://arxiv.org/abs/2611.40623v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40623v1",
+    "authors": [
+      "Xinying Hu",
+      "Xiang Hu",
+      "Xinyu Wei",
+      "Kewei Tu"
+    ],
+    "published": "2026-11-30T07:50:53Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "PlaySyn: Mining Creative Patterns for Image Editing Data and Evaluation",
+    "arxiv_id": "2611.40655v1",
+    "link": "https://arxiv.org/abs/2611.40655v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40655v1",
+    "authors": [
+      "Yuxiang Jiang",
+      "Cong Guo",
+      "Ke Lin",
+      "Youzheng Wu",
+      "Xiaodong He"
+    ],
+    "published": "2026-11-30T08:18:33Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+    "arxiv_id": "2611.41870v1",
+    "link": "https://arxiv.org/abs/2611.41870v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41870v1",
+    "authors": [
+      "Engin Deniz Alpman",
+      "Hüseyin Oktay Altun"
+    ],
+    "published": "2026-11-30T18:48:34Z",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CR"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+    "arxiv_id": "2611.41884v1",
+    "link": "https://arxiv.org/abs/2611.41884v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41884v1",
+    "authors": [
+      "Nasma Chaoui",
+      "Richard Khoury"
+    ],
+    "published": "2026-11-30T18:52:48Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "arxiv_id": "2611.41874v1",
+    "link": "https://arxiv.org/abs/2611.41874v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41874v1",
+    "authors": [
+      "Ben Krause"
+    ],
+    "published": "2026-11-30T18:49:24Z",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "arxiv_id": "2611.41869v1",
+    "link": "https://arxiv.org/abs/2611.41869v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41869v1",
+    "authors": [
+      "Lyuxin David Zhang",
+      "Dan Roth",
+      "Tomer Wolfson"
+    ],
+    "published": "2026-11-30T18:48:23Z",
+    "categories": [
+      "cs.AI",
+      "cs.IR"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+    "arxiv_id": "2611.41768v1",
+    "link": "https://arxiv.org/abs/2611.41768v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41768v1",
+    "authors": [
+      "Marek Šuppa",
+      "Jaroslav Kopčan"
+    ],
+    "published": "2026-11-30T18:06:47Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+    "arxiv_id": "2611.41685v1",
+    "link": "https://arxiv.org/abs/2611.41685v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41685v1",
+    "authors": [
+      "Zheng Jiang",
+      "Fang Niu",
+      "Yong Yan",
+      "Fangzhou Xiong",
+      "Xinjie Lin",
+      "Yuzhao Peng",
+      "Deyao Hong",
+      "Houde Qian",
+      "Huan-ang Gao",
+      "Lifeng Sun"
+    ],
+    "published": "2026-11-30T17:26:47Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "ABAQUS: The Quantitative Language Resource Index",
+    "arxiv_id": "2611.41563v1",
+    "link": "https://arxiv.org/abs/2611.41563v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41563v1",
+    "authors": [
+      "Jana Massoud",
+      "Sina Ahmadi"
+    ],
+    "published": "2026-11-30T16:31:41Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications",
+    "arxiv_id": "2611.41210v1",
+    "link": "https://arxiv.org/abs/2611.41210v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41210v1",
+    "authors": [
+      "Hyeonseok Kang",
+      "Hyuk Namgoong",
+      "Jaewon Heo",
+      "Sangkeun Jung"
+    ],
+    "published": "2026-11-30T13:51:25Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "arxiv_id": "2611.41909v1",
+    "link": "https://arxiv.org/abs/2611.41909v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41909v1",
+    "authors": [
+      "Xu He",
+      "Runqi Wang",
+      "Hejia Chen",
+      "Jiaming Zhang",
+      "Haoxian Zhang",
+      "Songlin Tang",
+      "Changyuan Zheng",
+      "Yifan Xu",
+      "Minghong Cai",
+      "Liyang Chen",
+      "Yiran Qiao",
+      "Pengfei Wan",
+      "Zhiyong Wu"
+    ],
+    "published": "2026-11-30T18:59:50Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  },
+  {
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "arxiv_id": "2611.41908v1",
+    "link": "https://arxiv.org/abs/2611.41908v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41908v1",
+    "authors": [
+      "Xueyi Liu",
+      "Haozhe Cui",
+      "Xizhe Feng",
+      "He Wang",
+      "Li Yi"
+    ],
+    "published": "2026-11-30T18:59:48Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - {\"error\":{\"message\":\"Authentication Fails, Your api key: ****e78f is invalid (re"
+  }
+]
