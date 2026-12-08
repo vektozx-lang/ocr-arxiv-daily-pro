@@ -1,1 +1,304 @@
-[]
+[
+  {
+    "title": "FineRich: Towards Holistic Fine-grained Text-rich Image Understanding via Versatile HTML-based Synthesis",
+    "arxiv_id": "2612.11339v1",
+    "link": "https://arxiv.org/abs/2612.11339v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11339v1",
+    "authors": [
+      "Beibei Zhang",
+      "Zongyi Li",
+      "Jun Lan",
+      "Zhiheng Li",
+      "Huijia Zhu",
+      "Weiqiang Wang"
+    ],
+    "published": "2026-12-07T15:50:56Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 966939c3-66"
+  },
+  {
+    "title": "Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories",
+    "arxiv_id": "2612.10386v1",
+    "link": "https://arxiv.org/abs/2612.10386v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10386v1",
+    "authors": [
+      "Zheng Chen",
+      "Jianxiao Tang",
+      "Mingshuang Leng",
+      "Haohao Huang",
+      "Junjie Yu",
+      "Anlong Chen"
+    ],
+    "published": "2026-12-07T05:49:02Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: cc076e60-4e"
+  },
+  {
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "arxiv_id": "2612.11710v1",
+    "link": "https://arxiv.org/abs/2612.11710v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
+    "authors": [
+      "Shantanu Jaiswal",
+      "Mihir Prabhudesai",
+      "Nikash Bhardwaj",
+      "Zheyang Qin",
+      "Amir Zadeh",
+      "Chuan Li",
+      "Katerina Fragkiadaki",
+      "Deepak Pathak"
+    ],
+    "published": "2026-12-07T18:59:22Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4d5d3a31-05"
+  },
+  {
+    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "arxiv_id": "2612.11687v1",
+    "link": "https://arxiv.org/abs/2612.11687v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
+    "authors": [
+      "Amir Aghdam",
+      "Shawn Bonk",
+      "Mahdi Alizadeh"
+    ],
+    "published": "2026-12-07T18:53:35Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 338d306d-b2"
+  },
+  {
+    "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+    "arxiv_id": "2612.11651v1",
+    "link": "https://arxiv.org/abs/2612.11651v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11651v1",
+    "authors": [
+      "Mubashir Ali Jamali",
+      "Danish Mahdi"
+    ],
+    "published": "2026-12-07T18:40:21Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: dca2391a-ff"
+  },
+  {
+    "title": "What Learned KV-Cache Compensation Actually Repairs",
+    "arxiv_id": "2612.11620v1",
+    "link": "https://arxiv.org/abs/2612.11620v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11620v1",
+    "authors": [
+      "Satyam Rai"
+    ],
+    "published": "2026-12-07T18:22:13Z",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8c0264f2-dc"
+  },
+  {
+    "title": "LLM agents refine a single-site water model",
+    "arxiv_id": "2612.11592v1",
+    "link": "https://arxiv.org/abs/2612.11592v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11592v1",
+    "authors": [
+      "Alexander Zhao",
+      "Achuth Chandrasekhar",
+      "Dariush M. Heiranian",
+      "Amir Barati Farimani"
+    ],
+    "published": "2026-12-07T18:03:16Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8b7eb38d-90"
+  },
+  {
+    "title": "Measuring Directed Documentation Structure with Normalized Magnetic Spectra",
+    "arxiv_id": "2612.11515v1",
+    "link": "https://arxiv.org/abs/2612.11515v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11515v1",
+    "authors": [
+      "Rocker D'Antonio",
+      "Dimitrios Michael Manias"
+    ],
+    "published": "2026-12-07T17:12:13Z",
+    "categories": [
+      "cs.SI",
+      "cs.IR",
+      "cs.SE"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0b65116a-4f"
+  },
+  {
+    "title": "Correcting AdamW Momentum with Feed-Forward Output Displacements",
+    "arxiv_id": "2612.11502v1",
+    "link": "https://arxiv.org/abs/2612.11502v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11502v1",
+    "authors": [
+      "Yuehu Gong"
+    ],
+    "published": "2026-12-07T17:06:22Z",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7a472001-fb"
+  },
+  {
+    "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+    "arxiv_id": "2612.11499v1",
+    "link": "https://arxiv.org/abs/2612.11499v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11499v1",
+    "authors": [
+      "Hanlin Chen",
+      "Chung-Ching Lin",
+      "Yuyang Zhao",
+      "Dongyue Lu",
+      "Zhengyuan Yang",
+      "Xiaofei Wang",
+      "Kevin Lin",
+      "Zhendong Wang",
+      "Yu Yang",
+      "Lijuan Wang"
+    ],
+    "published": "2026-12-07T17:05:07Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: e89b8455-db"
+  },
+  {
+    "title": "OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech",
+    "arxiv_id": "2612.11176v1",
+    "link": "https://arxiv.org/abs/2612.11176v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11176v1",
+    "authors": [
+      "Mykhailo Shtopko",
+      "Ihor Stepanov",
+      "Dmytro Vodianytskyi",
+      "Oleksandr Lukashov"
+    ],
+    "published": "2026-12-07T14:23:18Z",
+    "categories": [
+      "cs.CL",
+      "cs.CV",
+      "cs.IR",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0fa8e5f8-2c"
+  },
+  {
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "arxiv_id": "2612.11717v1",
+    "link": "https://arxiv.org/abs/2612.11717v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11717v1",
+    "authors": [
+      "Yujie Guo",
+      "Lingteng Qiu",
+      "Yihui Yang",
+      "Yudong Jin",
+      "Rui Peng",
+      "Zilong Dong",
+      "Xiaowei Zhou"
+    ],
+    "published": "2026-12-07T18:59:56Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 18b7fb93-82"
+  },
+  {
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "arxiv_id": "2612.11715v1",
+    "link": "https://arxiv.org/abs/2612.11715v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11715v1",
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Huachen Gao",
+      "Baorui Ma",
+      "Andreas Geiger",
+      "Anpei Chen"
+    ],
+    "published": "2026-12-07T18:59:47Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3db9f3a8-60"
+  },
+  {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "arxiv_id": "2612.11712v1",
+    "link": "https://arxiv.org/abs/2612.11712v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+    "authors": [
+      "Zehan Zheng",
+      "Wei Cao",
+      "Chenlong Wang",
+      "Xingrui Wang",
+      "Esther Xu Fei",
+      "Jianwen Xie",
+      "Yaoyao Liu",
+      "Jieneng Chen",
+      "Alan Yuille"
+    ],
+    "published": "2026-12-07T18:59:32Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 008fd47d-22"
+  },
+  {
+    "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+    "arxiv_id": "2612.11709v1",
+    "link": "https://arxiv.org/abs/2612.11709v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11709v1",
+    "authors": [
+      "Shihao Wang",
+      "Zhiyuan Qi",
+      "Xinyu Wei",
+      "Yanjun Guo",
+      "Pengfei Wang",
+      "Xuyang Liu",
+      "Zhiding Yu",
+      "Lei Zhang"
+    ],
+    "published": "2026-12-07T18:59:18Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4726a3eb-fa"
+  }
+]
