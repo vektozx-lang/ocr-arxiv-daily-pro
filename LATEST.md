@@ -1,300 +1,300 @@
-# OCR arXiv Daily Pro — 2026-12-08
+# OCR arXiv Daily Pro — 2026-12-09
 
 > 自动生成，共收录 **15** 篇高相关论文
 
-> 时间窗口：2026-12-07 09:10 - 2026-12-08 09:10 (Asia/Shanghai)
+> 时间窗口：2026-12-08 09:10 - 2026-12-09 09:10 (Asia/Shanghai)
 
 ---
 
 ## 📊 今日综合分析
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 10bacac1-37
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4e6e7aca-85
 
 ---
 
 ## 📄 论文详情
 
-### 1. FineRich: Towards Holistic Fine-grained Text-rich Image Understanding via Versatile HTML-based Synthesis
+### 1. Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents
 
-- **ArXiv ID**: [2612.11339v1](https://arxiv.org/abs/2612.11339v1)
-- **作者**: Beibei Zhang, Zongyi Li, Jun Lan, Zhiheng Li, Huijia Zhu...
-- **发布时间**: 2026-12-07
-- **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.11339v1](https://arxiv.org/pdf/2612.11339v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Fine-grained Text-rich Image Understanding (Fine-grained TIU) is challenging for multimodal large language models (MLLMs) to accurately perceive and understand textual details from their long visual contexts. However, existing benchmarks remain limited in scope and cannot comprehensively evaluate these capabilities. In this paper, we introduce FRBench, a holistic benchmark that systematically covers all 90 combinations of six image types, three granularity levels, and five task domains, enabling a thorough evaluation for fine-grained TIU. To construct high-quality data, we develop a versatile HTML-based synthesis pipeline that renders diverse text-rich images and derives source-traceable TIU annotations. Specifically, we convert source images into HTML and edit evidence region related to the query to increase local information density. Using this pipeline, we further automatically build a 34K training set and propose FineRich, a novel two-stage training method for fine-grained TIU, which includes: 1) a prefix-guided region-to-image OPSD stage that first strengthens basic fine-grained text recognition; and 2) a multi-task GRPO training stage further specializes the model across diverse TIU tasks. Experiments show that FineRich achieves leading performance on FRBench while improving performance on other fine-grained TIU and general OCR benchmarks, demonstrating strong fine-grained capabilities and remarkable generalization. Our code is available at https://github.com/inclusionAI/FineRich.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 966939c3-66
-
----
-
-### 2. Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories
-
-- **ArXiv ID**: [2612.10386v1](https://arxiv.org/abs/2612.10386v1)
-- **作者**: Zheng Chen, Jianxiao Tang, Mingshuang Leng, Haohao Huang, Junjie Yu...
-- **发布时间**: 2026-12-07
+- **ArXiv ID**: [2612.12515v1](https://arxiv.org/abs/2612.12515v1)
+- **作者**: Shi Chen, Hayato Aida, Makoto Morinaga, Kosuke Arima
+- **发布时间**: 2026-12-08
 - **分类**: cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.10386v1](https://arxiv.org/pdf/2612.10386v1)
+- **PDF**: [https://arxiv.org/pdf/2612.12515v1](https://arxiv.org/pdf/2612.12515v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Likelihood-based detectors commonly compress token-level evidence into a position-invariant statistic, obscuring how discriminative information changes along a sequence. We instead score candidate text under two contrastive prompts that encode general machine- and human-writing priors within a single language model. Their rectified log-likelihood differences form position-dependent trajectories: both class responses decay sharply, yet the mean machine-human separation persists and becomes relatively more pronounced toward later positions. Motivated by this persistent later signal, we propose ContraDetect, which emphasizes later evidence through normalized linearly increasing positional weights. The resulting score is differentiable almost everywhere and introduces no classifier head, supporting both frozen zero-shot detection and direct optimization of the scorer with margin-and-anchor objectives. On the full MIRAGE benchmark, the frozen detector achieves the highest AUROC among published training-free baselines in all six DIG/SIG Generate, Polish, and Rewrite partitions, with a macro-AUROC of 0.7679. Fine-tuning on only 500 out-of-domain ImBD pairs, without MIRAGE adaptation, raises macro-AUROC to 0.9897 and macro-averaged true-positive rate at 5% false-positive rate (TPR@5%) to 0.9684, exceeding the strongest reported training-based result in every AUROC and TPR@5% comparison. Beyond analyses of sequence length, domains, source corpora, 17 generators, prompt granularity, and fine-tuning components, we test whether the learned signal transfers across languages. Using the same English prompts and no target-language supervision, the fine-tuned detector achieves a strong macro-AUROC of 0.9827 across seven non-English languages.
+We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts and two-page spreads, a very large mixed character set, and handwriting make Japanese documents a weak spot of existing document parsing models. We address this with two methods. The first is failure-driven render-as-annotation synthesis: a data engine describes pages as code and renders them, so that block classes, bounding boxes, reading order, and text are all taken directly from the rendering process. This natively covers vertical typesetting, tate-chu-yoko, warichu, furigana, two-page spreads, and synthetic handwriting; what to synthesize is decided by the model's failure patterns, and a difficulty grading supports curriculum learning on about 600K synthetic pages. The second is verifiable preference and policy optimization: using the text layer of born-digital PDFs as a verifiable reference, which removes the need for human transcription of real pages, we first perform Verifiable Preference Optimization with DPO on on-policy preference data, correcting the model's greedy decoding path with its own good samples, and then Verifiable Policy Optimization with DAPO, optimizing online a composite verifiable reward that explicitly encodes typical failures of Japanese documents such as missed text, text swallowed into figures, local repetition, and spread-order errors. Stockmark-OCR achieves an Overall score of 93.58 and a text edit distance of 0.0579 on OmniDocBench-JASyn, both the best among all compared models. It obtains the lowest CER (0.0628) on the real vertical-document benchmark VJRODa, and a 1-CER of 0.8849 on JaWildText handwriting OCR, the highest among end-to-end document parsing models with up to 3B parameters.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: cc076e60-4e
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: bc29e183-b7
 
 ---
 
-### 3. How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+### 2. HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration
 
-- **ArXiv ID**: [2612.11710v1](https://arxiv.org/abs/2612.11710v1)
-- **作者**: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh...
-- **发布时间**: 2026-12-08
-- **分类**: cs.CV, cs.AI, cs.LG
-- **PDF**: [https://arxiv.org/pdf/2612.11710v1](https://arxiv.org/pdf/2612.11710v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4d5d3a31-05
-
----
-
-### 4. MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding
-
-- **ArXiv ID**: [2612.11687v1](https://arxiv.org/abs/2612.11687v1)
-- **作者**: Amir Aghdam, Shawn Bonk, Mahdi Alizadeh
-- **发布时间**: 2026-12-08
-- **分类**: cs.CL, cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.11687v1](https://arxiv.org/pdf/2612.11687v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 338d306d-b2
-
----
-
-### 5. SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi
-
-- **ArXiv ID**: [2612.11651v1](https://arxiv.org/abs/2612.11651v1)
-- **作者**: Mubashir Ali Jamali, Danish Mahdi
-- **发布时间**: 2026-12-08
-- **分类**: cs.CL, cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.11651v1](https://arxiv.org/pdf/2612.11651v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to frozen representations improved from 0.8605 to 0.9298 macro F1 for news and from 0.7066 to 0.7988 for sentiment, mostly by CPT. The natural language inference probe remained below baseline. Under prompting, the SFT checkpoint scored 0.1455 macro F1 for news and zero for sentiment and inference. Factual question answering reached 0.2406 token F1 with zero exact matches. Translation and transliteration reached 7.61 and 8.09 chrF++. Source overlap limits interpretation of news perplexity, sentiment and factual answers. HellaSwag normalized accuracy fell from 60.7% to 28.9% after CPT. The tokenizer's role in this decline remains unresolved. On 200 Sindhi documents, Original averaged 5.20 tokens per word and Rebuilt 1.22. Rebuilt preserved one original ID. Evaluated without model training, the equally large Append-only vocabulary preserved all 32,000 original IDs and used 13.6% fewer tokens than Original on average across 300 Sindhi excerpts.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: dca2391a-ff
-
----
-
-### 6. What Learned KV-Cache Compensation Actually Repairs
-
-- **ArXiv ID**: [2612.11620v1](https://arxiv.org/abs/2612.11620v1)
-- **作者**: Satyam Rai
-- **发布时间**: 2026-12-08
-- **分类**: cs.LG, cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.11620v1](https://arxiv.org/pdf/2612.11620v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Training-free compensations help little, and the learned ones we designed help only if all compressed layers are calibrated together against the full model's predictions; fitted layer by layer, they give no gain. We ask what such a calibration repairs. Our compensation, CalKV, corrects the discarded tokens' mean key and value with two small networks. Given another document's statistics instead of its own, it keeps 82-92% of its gain, and an adapter of the same size that sees no statistics matches it on both models we tested. What joint calibration repairs is therefore mostly a systematic shift that does not depend on the discarded content, which explains why a recurrent state that stores 65 times more does no better; the document's own statistics add a small, significant part, larger on Qwen3-8B than on Qwen3-0.6B and no larger on Qwen3-14B. The repair is cheap and applies broadly. On Qwen3-8B, without re-tuning, CalKV lowers the loss on tokens that depend on long context by 0.26 nats for RazorAttention at 25% of the cache, a gain that replicates on a fresh held-out set registered in advance and reaches 0.32 nats at 32K tokens, adds 1.2-1.8 points on RULER for RazorAttention and CAKE, improves KVzip, the strongest selector we tested, and carries over to Llama-3.1-8B and Llama-3.2-1B.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8c0264f2-dc
-
----
-
-### 7. LLM agents refine a single-site water model
-
-- **ArXiv ID**: [2612.11592v1](https://arxiv.org/abs/2612.11592v1)
-- **作者**: Alexander Zhao, Achuth Chandrasekhar, Dariush M. Heiranian, Amir Barati Farimani
-- **发布时间**: 2026-12-08
-- **分类**: cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.11592v1](https://arxiv.org/pdf/2612.11592v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Automated fitting can tune the parameters of an interatomic potential, but changing its functional form requires diagnosing why a model fails. We report a proof of concept in which large language model (LLM) agents refine the single-site mW water potential through repeated cycles of proposal, molecular dynamics testing, diagnosis and model freezing, with humans approving each launch. Starting from a polynomial representation of mW, the agents added a coordination embedding and flexible radial terms for pairwise interactions, then pursued a remaining thermal-response error through coefficient optimization, independent agent reviews and falsification tests. The resulting model, LLM-mW, retains the accuracy of mW for ambient structure and energetics, with the density at 298 K within 0.1% of water, the enthalpy of vaporization within 1.2% and a slightly lower radial distribution function error. It gives an isothermal compressibility of $46.4\times10^{-6}$ bar$^{-1}$ at 298 K, against 45.3 for water and 19.5 for mW, exhibiting a substantial improvement over the original mW model. Among properties never used in fitting, it places the density maximum at 278.5 K, against 277 K for water and below 253 K for mW, predicts the density at 1000 bar within 0.3%, and gives an ice I$_h$ density of 0.916 g cm$^{-3}$, against 0.917 for ice and 0.979 for mW. The agents attributed the remaining expansion error to the thermal-pressure coefficient, which is 4.3 bar K$^{-1}$ in LLM-mW and 5.7 bar K$^{-1}$ in water. A targeted change to three coefficients did not address this deficit. LLM-mW overestimates the melting temperature by about 20 K, with an entropy of melting 17% below experiment, and has a self-diffusion coefficient 2.2 times that of water. We document the agents' decisions, their errors, the human interventions and the computational cost.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8b7eb38d-90
-
----
-
-### 8. Measuring Directed Documentation Structure with Normalized Magnetic Spectra
-
-- **ArXiv ID**: [2612.11515v1](https://arxiv.org/abs/2612.11515v1)
-- **作者**: Rocker D'Antonio, Dimitrios Michael Manias
-- **发布时间**: 2026-12-08
-- **分类**: cs.SI, cs.IR, cs.SE
-- **PDF**: [https://arxiv.org/pdf/2612.11515v1](https://arxiv.org/pdf/2612.11515v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Answering procedural questions can require information from several documentation pages. Hyperlink direction shapes the routes available to readers and retrieval agents seeking the semantic context needed to answer. This work evaluates an established symmetric normalized magnetic Laplacian as a documentation measurement profile, with explicit graph views, ordinary connectivity comparators and numerical qualification, implemented in the reusable RetrievalArena framework introduced in this work. Across fourteen corpus snapshots, component profiles reveal structural differences whose interpretation depends on connected coverage, charge and topology. Controlled directed-cycle reversals preserve the weighted undirected graph, degrees, reciprocity, connectivity partitions and trophic incoherence. They produce numerically resolved changes in ten corpora (54 of 77 selected reversals), with magnitudes and localization varying by corpus. A whole-corpus Docker refinement application changes the profiles and supplies observed use of editor-added links, without establishing improved retrieval or answer quality. The study establishes orientation sensitivity, blind spots and the coverage and localization checks needed for interpretation.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0b65116a-4f
-
----
-
-### 9. Correcting AdamW Momentum with Feed-Forward Output Displacements
-
-- **ArXiv ID**: [2612.11502v1](https://arxiv.org/abs/2612.11502v1)
-- **作者**: Yuehu Gong
-- **发布时间**: 2026-12-08
-- **分类**: cs.LG, cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.11502v1](https://arxiv.org/pdf/2612.11502v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-An AdamW step changes both projections of a feed-forward network (FFN). We evaluate how their accumulated momentum would change the FFN output, then correct both first moments against a local target from the output gradient. We tested the method on dense GELU language models trained on FineWeb-Edu for 28,800 steps and 118M prediction targets. After tuning the optimizers on validation data, we compared frozen settings on new training seeds and test documents. At 97.8M parameters, test perplexity was 47.518 for AdamW, 46.864 for per-matrix activation-keyed momentum (AK) in the FFNs, and 46.207 for our correction. The paired 95% interval favored the correction over AdamW and included zero against AK. At 9.0M, the correction and AK reached 69.453 and 69.560, respectively, versus 70.658 for AdamW. Controls at smaller widths also matched or improved on the joint correction when the partner's trial step was held fixed. The larger model shows a fixed-step gain over tuned AdamW. The contribution of cross-matrix coupling remains open.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7a472001-fb
-
----
-
-### 10. HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation
-
-- **ArXiv ID**: [2612.11499v1](https://arxiv.org/abs/2612.11499v1)
-- **作者**: Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang...
-- **发布时间**: 2026-12-08
-- **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.11499v1](https://arxiv.org/pdf/2612.11499v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Image-to-3D scene generation must recover both object geometry and plausible spatial relations. A common diffusion-based pipeline, exemplified by SAM 3D, generates each object separately and assembles the results. This preserves local details, but the lack of strong scene-level constraints often causes floating objects, interpenetrations, missing contacts, or implausible relative scales. Inspired by human designers who plan a layout before placing assets, we introduce HoloCode, a code-centric multi-agent framework. Given a single image and 2D localization cues, a vision-language model (VLM)-based Arranger Agent predicts executable Blender Python layout code with object identities and 3D transforms. A Modeler Agent binds each object to geometry through asset retrieval or image-to-3D object generation, and a Refiner Agent renders the scene and edits the code from visual feedback. The code representation exposes object names, positions, rotations, and scales, making generated scenes editable and interpretable. We train the code-generating agents using Blender Python datasets built from SAGE and 3D-FRONT, then further optimize them with GRPO rewards for executability and spatial alignment. Experiments in in-domain and cross-domain settings show that HoloCode improves scene-level plausibility while preserving object fidelity. Project page is available at https://holocode3d.github.io/ .
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: e89b8455-db
-
----
-
-### 11. OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech
-
-- **ArXiv ID**: [2612.11176v1](https://arxiv.org/abs/2612.11176v1)
-- **作者**: Mykhailo Shtopko, Ihor Stepanov, Dmytro Vodianytskyi, Oleksandr Lukashov
-- **发布时间**: 2026-12-07
-- **分类**: cs.CL, cs.CV, cs.IR
-- **PDF**: [https://arxiv.org/pdf/2612.11176v1](https://arxiv.org/pdf/2612.11176v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2), 1.2 points below the teacher's public results, reaches 91.5% of the teacher on the English non-OCR tasks of MIEB with 2.7x fewer active parameters per image, and comes within 1.2 points of it on the English speech tasks of MAEB. The 4-layer OmniDeBERTa-100M-A30M-Embedder, with 30M active parameters, keeps 96.7% of the teacher's MTEB score. OmniDeBERTa-300M-A115M-Base transcribes LibriSpeech with 3.6% and 7.3% WER on test-clean and test-other, close to Whisper small.en, and reaches 79.0 CIDEr zero-shot on NoCaps with selection among six candidates. All Embedders share the teacher's vector space and, on GPU with our fused kernels, encode images and speech 4-18x faster than the teacher.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0fa8e5f8-2c
-
----
-
-### 12. PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
-
-- **ArXiv ID**: [2612.11717v1](https://arxiv.org/abs/2612.11717v1)
-- **作者**: Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng...
+- **ArXiv ID**: [2612.12446v1](https://arxiv.org/abs/2612.12446v1)
+- **作者**: Zhiming Hu, Angela Ye, Ran Zhang, Tristan Ty Aumentado-Armstrong, Samrudhdhi B. Rangrej...
 - **发布时间**: 2026-12-08
 - **分类**: cs.CV, cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.11717v1](https://arxiv.org/pdf/2612.11717v1)
+- **PDF**: [https://arxiv.org/pdf/2612.12446v1](https://arxiv.org/pdf/2612.12446v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.
+Diffusion-based image restoration models produce visually compelling results but systematically hallucinate text, generating characters that appear sharp and legible yet are factually incorrect. As text fidelity emerges as a key requirement for real-world image restoration, this failure mode poses a fundamental barrier to wide deployments of diffusion-based models: a model that replaces degraded-but-faithful text with sharp-but-wrong text misleads users and erodes trust. Recent text-aware models mitigate this by feeding text extracted from intermediate outputs or low-resolution (LR) images into the prompt, but they provide no mechanism to detect or correct the hallucinations that still commonly arise. In this work, we present a systematic study on how to improve text restoration during denoising, demonstrating that standard global conditioning alone is inadequate and that optical character recognition (OCR) confidence scores reliably predict word-level correctness. Grounded in these findings, we propose HalluciText, a training-free framework consisting of two complementary interventions: (i) Confidence-Weighted Classifier-Free Guidance (CW-CFG), which concentrates guidance energy on text regions weighted by OCR confidence to improve text recall; and (ii) VLM-Guided Test-Time Guidance (V-TTG), which leverages a vision-language model (VLM) to identify hallucinated regions and corrects them towards a faithful reference, improving text precision. Both operate solely on the noise prediction or latent representation, making them agnostic to the diffusion backbone and text spotting model. We demonstrate the effectiveness of HalluciText on state-of-the-art (SOTA) text-aware models, achieving up to 4.42 points of improvement in end-to-end text recognition F1 on several datasets without degrading image quality.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 18b7fb93-82
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 684e9d4c-de
 
 ---
 
-### 13. LoopViM: Looped Visual Memory Transformer
+### 3. Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats
 
-- **ArXiv ID**: [2612.11715v1](https://arxiv.org/abs/2612.11715v1)
-- **作者**: Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger...
+- **ArXiv ID**: [2612.13226v1](https://arxiv.org/abs/2612.13226v1)
+- **作者**: Sai Yashwant, Siddhartha Jain, Shreyash Gupta, Aswin Samayapurathan, Shubham
 - **发布时间**: 2026-12-08
+- **分类**: cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.13226v1](https://arxiv.org/pdf/2612.13226v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an untrusted-document boundary: an uploaded resume can contain instructions directed at an LLM, machine-readable text concealed from human reviewers, Unicode and encoding evasions, multilingual adversarial content, or sensitive personal data. We present SECURERESUME, a finalized multi-layer architecture that places container validation, hidden-content analysis, normalized prompt-injection screening, language-aware controls, personally identifiable information (PII) redaction, and post-extraction guardrails around the generative model. The system accepts PDF, Word, text, rich-text, and image inputs; supports native-text, OCR, and vision routing; and defines security policies for 14 languages. On 120 prompt-injected and 67 clean resumes, the final evaluation reports 85.83% injection recall, 100% precision, a 14.17% false-negative rate, and a 0% false-positive rate. Hidden-content blocking reaches 69.39% for camouflaged text and 86.84% for small-font text, while PII recall is 100% for email, 99.53% for phone numbers, and 98.68% for LinkedIn identifiers. In the 161-document field-accuracy evaluation, the security gate passes 157 resumes and blocks four: two with detected hidden keywords and two false-positive alarms. The security-enabled configuration achieves 87.64% field accuracy, 92.08% precision, and a 7.52% hallucination rate, compared with 87.45%, 91.18%, and 8.45%, respectively, with controls disabled. The results demonstrate that representation-aware, defense-in-depth controls can materially reduce adversarial-document risk while retaining high structured-extraction precision.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: abf9a5ee-5e
+
+---
+
+### 4. IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models
+
+- **ArXiv ID**: [2612.13160v1](https://arxiv.org/abs/2612.13160v1)
+- **作者**: Yirui Zhan, Ji Deng, Jun Gao
+- **发布时间**: 2026-12-08
+- **分类**: cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.13160v1](https://arxiv.org/pdf/2612.13160v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Summarizing user intent from historical GUI interactions is a key capability for building personalized user memory, enabling applications such as proactive recommendation and personalized assistance. But existing approaches often rely on computationally expensive multimodal models. Yet, many GUI trajectories contain useful intent cues in textual UI elements, while user actions help identify the most relevant information. Thus we introduce \textbf{IntentSum}, which combines local optical character recognition (OCR) with a small text encoder--decoder to infer the goal fully offline. Its action-guided OCR differencing records newly visible or updated text after an interaction on the same page. With only 247M parameters, FLAN-T5-base (247M) achieves an average relative BiFact F1 improvement of 4.1\% over larger baselines. End-to-end inference takes 1.014 seconds per trajectory on a single RTX A6000, making IntentSum 2.5$\times$ faster than the 7B baseline. The source code is available at: https://github.com/marlcplhra/IntentSum.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 355ed69a-38
+
+---
+
+### 5. Ambient Scribing as a Contrast Agent for Clinical Documentation
+
+- **ArXiv ID**: [2612.13360v1](https://arxiv.org/abs/2612.13360v1)
+- **作者**: Naren Akash, Ratna Kumar Natta, Shriti Raj, Mohit Jain, Gaurav Mojasia...
+- **发布时间**: 2026-12-08
+- **分类**: cs.HC, cs.AI, cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.13360v1](https://arxiv.org/pdf/2612.13360v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+AI ambient scribes transcribe the conversation between physician and patient and generate a clinical note from it. Most studies of these systems come from the United States and Europe and focus on the generated note. We investigate how an ambient scribe becomes part of the clinical documentation process in a setting with high patient volumes, multilingual and code-mixed consultations, and partly handwritten records, conditions found in many hospitals in the Global South. We developed an ambient scribe supporting eleven Indian languages and deployed it for eighteen weeks in outpatient departments of two tertiary hospitals in India, where 134 physicians recorded 8,818 consultations. We analysed usage logs and interviewed fifteen physicians, examining their accounts thematically and through an inventory of the changes they made to their practice. Like a contrast agent in medical imaging, the scribe made visible parts of the documentation process that are otherwise hard to see. Because it captured only what was said aloud, it showed how much of the note came from other sources, including silent examinations, assistants, and records that patients carried. The scribe automated one part of this process, and physicians redistributed the remaining work across people and channels. It also added work of its own, such as waiting for, checking and restructuring the draft, and the meaning of code-mixed statements could change between the conversation and the note. Physicians changed what they said aloud, when they recorded and which consultations they used the scribe for, and many of those we interviewed narrowed their use or stopped. We discuss implications for designing and evaluating ambient scribes as one part of the documentation process, including support for sources beyond the conversation, visible provenance for each statement, and evaluations that account for the work the system adds.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 09510ee8-16
+
+---
+
+### 6. YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video
+
+- **ArXiv ID**: [2612.13112v1](https://arxiv.org/abs/2612.13112v1)
+- **作者**: Tiago Caldeira, Majid Khonji, Jorge Dias, Pedro U. Lima
+- **发布时间**: 2026-12-08
+- **分类**: cs.AI, cs.RO
+- **PDF**: [https://arxiv.org/pdf/2612.13112v1](https://arxiv.org/pdf/2612.13112v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Open road maps often lack the attributes that drivers and route planners rely on, such as the speed limit, or carry values that are out of date. A wrong limit misleads the speed warning of a navigation app and the free-flow travel time of an autonomous vehicle's planner alike. We present YoJo (You Only Jev Once), a low-cost and simple method that verifies and corrects these attributes from driving video with Jev, a typed decision model: it is asked a fixed set of questions with declared options and returns a probability for every option, so one call per frame answers every question. It needs a camera, a phone GPS and no training: adapting it to a new city means editing a list of questions. OCR acts as a second reader of signs, and a cascade uses the confidence to accept a reading, pass it to OCR or return unknown. Each reading is placed on an OpenStreetMap way, and where a confident reading, OCR and the driven speed agree against the map, the method proposes a correction that a person confirms before the map is edited. On four own drives in Abu Dhabi, by day and night, all 33 readings of speed-limit signs above 0.6 confidence are correct against hand labels, no other sign is read as a limit above 0.9, and above 0.9 confidence the reading agrees with an independent OCR reader on 23 of 24 readable signs. The comparison with the map found wrong speed limits on three drives, among them a street signed 80\,km/h that the map tagged 60, and a person confirmed each before a correction was proposed. Two public driving videos serve as an additional check. The API fees of the model are 0.00014\,USD per frame. The code and the map data are public, and the own drives will be released with them to reproduce every result.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c5e58708-63
+
+---
+
+### 7. Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models
+
+- **ArXiv ID**: [2612.13392v1](https://arxiv.org/abs/2612.13392v1)
+- **作者**: Fan Gao, Yahui Liu, Zhaoxing Zhang, Jiyang Qi, Jiahui Yang...
+- **发布时间**: 2026-12-08
+- **分类**: cs.CV, cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.13392v1](https://arxiv.org/pdf/2612.13392v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Recent multimodal large language models (MLLMs) can solve Olympiad-level reasoning problems from clean images yet struggle to read basic symbols and spatial relations in human-legible photographs. We term this mismatch between advanced reasoning and fragile visual perception the Perception-Reasoning Imbalance. To investigate this imbalance, we introduce Homework in the Wild (HIW-100), a benchmark comprising 100 homework problem groups that pair naturally captured student photographs with corresponding digital versions. Across 15 frontier MLLMs, accuracy drops by 21.0-60.0 percentage points on photographs, with a mean drop of 33.9 points. Extended reasoning, using token budgets up to 96K or provider-specific maximum reasoning settings, does not close this gap: the best observed wild-image accuracy is 69.0%, and some models regress by up to 13.0 points. Error analysis identifies perceptual errors in 87.8% of 288 audited clean-correct/wild-incorrect responses, involving glyph recognition, spatial relation binding, and separation of printed content from student annotations. Attention analysis, together with image rotation correction and handwriting removal, provides further evidence for these perceptual failures. Motivated by these findings, we develop a self-alignment method that trains a model on its own verified clean-image solutions paired with synthetically degraded views. This approach improves wild accuracy by 7.0-9.0 points and reduces the clean-wild gap by 23.7%-31.6%, alongside a 2-3-point decline in clean-image accuracy. Together, our benchmark, diagnostic analyses, and self-alignment method provide a systematic approach to identifying and reducing perceptual failures in real-world multimodal reasoning.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 09660552-88
+
+---
+
+### 8. A standardized schema for automated meta-analysis of white-matter tracts literature
+
+- **ArXiv ID**: [2612.13658v1](https://arxiv.org/abs/2612.13658v1)
+- **作者**: Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli
+- **发布时间**: 2026-12-09
+- **分类**: q-bio.NC, cs.CL, q-bio.QM
+- **PDF**: [https://arxiv.org/pdf/2612.13658v1](https://arxiv.org/pdf/2612.13658v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 66230a29-6a
+
+---
+
+### 9. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+
+- **ArXiv ID**: [2612.13678v1](https://arxiv.org/abs/2612.13678v1)
+- **作者**: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
+- **发布时间**: 2026-12-09
+- **分类**: cs.CV, cs.AI, cs.GR
+- **PDF**: [https://arxiv.org/pdf/2612.13678v1](https://arxiv.org/pdf/2612.13678v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 00d235c9-e0
+
+---
+
+### 10. EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning
+
+- **ArXiv ID**: [2612.13599v1](https://arxiv.org/abs/2612.13599v1)
+- **作者**: Dongyue Lu, Guian Fang, Ao Liang, Wei Chow, Lingdong Kong...
+- **发布时间**: 2026-12-09
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.11715v1](https://arxiv.org/pdf/2612.11715v1)
+- **PDF**: [https://arxiv.org/pdf/2612.13599v1](https://arxiv.org/pdf/2612.13599v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.
+Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and under glare, where frames degrade. Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physical and geometric truth. Across eight real and simulated driving datasets, its 1.76M question-answer pairs over 21 types query metric motion, closing speed, time-to-collision, and future trajectories under matched clean, degraded, and real adverse frames. Built on this benchmark, EventPilot-VLM integrates events into a pretrained VLM through gated local event injection, binding fine-grained motion to its corresponding image region while preserving pretrained visual semantics and token layout, alongside compact global temporal tokens for scene-level dynamics, enabling single-stage training with no separate alignment. Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs. Compared against an identical RGB-only model, events yield substantial gains on degraded frames, real adverse scenes, and barely visible targets, while lowering open-loop planning error without ego status, showing that event streams recover both agent and ego dynamics where frames fail.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3db9f3a8-60
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1c7253e7-6f
 
 ---
 
-### 14. Code Any Shape: Feedforward 3D Program Generation from a Single Image
+### 11. The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse
 
-- **ArXiv ID**: [2612.11712v1](https://arxiv.org/abs/2612.11712v1)
-- **作者**: Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei...
-- **发布时间**: 2026-12-08
+- **ArXiv ID**: [2612.13531v1](https://arxiv.org/abs/2612.13531v1)
+- **作者**: Zhicheng Zheng, Cheng Zhang, Shengping Yu, Tianxiang Zhao
+- **发布时间**: 2026-12-09
+- **分类**: cs.CL, cs.AI, cs.LG
+- **PDF**: [https://arxiv.org/pdf/2612.13531v1](https://arxiv.org/pdf/2612.13531v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: ed2c862e-80
+
+---
+
+### 12. Hidden evaluation choices in high-resolution anomaly localization
+
+- **ArXiv ID**: [2612.13523v1](https://arxiv.org/abs/2612.13523v1)
+- **作者**: Tinon Turja Majumder, Mohammad Forhad Hossain, Mohammad Nurul Huda
+- **发布时间**: 2026-12-09
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.11712v1](https://arxiv.org/pdf/2612.11712v1)
+- **PDF**: [https://arxiv.org/pdf/2612.13523v1](https://arxiv.org/pdf/2612.13523v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.
+Fabric inspection cameras record frames thousands of pixels wide, while anomaly detectors take inputs of a few hundred pixels, so every system decides how to cut frames and what to fit the detector's memory bank on. We show that these choices change measured defect localization by amounts comparable to the choice of detector, and give cheap checks that expose them. The main case is RAW-FABRID, a whole-roll dataset that releases original frames, masks and crop positions. Its released crops leave 7.39% of the marked defect pixels outside every crop; restoring that coverage raised pixel average precision (AP) by 0.022 to 0.032 for three detectors, on each of seven held-out rolls. Cutting frames into 256-pixel tiles lowered the AP of a Wide-ResNet-50 PatchCore-style detector by 0.024 (95% interval 0.016 to 0.035), on every roll and across five bank refits; the loss concentrated where tile edges crossed defects and fell to 0.010 with 512-pixel tiles. On 21 OLP fabric categories, tiling lowered AP by 0.011 on average, on 17 of 21 fabrics (interval including zero). Fitting each pipeline's bank on its own layout removed a DINOv2 detector's apparent tiling gain of about 0.2 AP, and the remaining difference changed sign with how the bank was built. Tiling saved time only for DINOv2; for Wide-ResNet-50 it took as long or 10% longer. On AITEX and TSFabrics the effect was small or unstable. We provide a label-only coverage audit, rules for when to tile, and a reporting checklist for crop, tiling and memory-bank choices.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 008fd47d-22
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 73706cfb-f2
 
 ---
 
-### 15. WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild
+### 13. What Memory Do World Models Need?
 
-- **ArXiv ID**: [2612.11709v1](https://arxiv.org/abs/2612.11709v1)
-- **作者**: Shihao Wang, Zhiyuan Qi, Xinyu Wei, Yanjun Guo, Pengfei Wang...
-- **发布时间**: 2026-12-08
-- **分类**: cs.CV, cs.RO
-- **PDF**: [https://arxiv.org/pdf/2612.11709v1](https://arxiv.org/pdf/2612.11709v1)
+- **ArXiv ID**: [2612.13504v1](https://arxiv.org/abs/2612.13504v1)
+- **作者**: Mingxuan Cui, Shihua Zhang, Haiquan Lu, Xinchao Wang
+- **发布时间**: 2026-12-09
+- **分类**: cs.CV, cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.13504v1](https://arxiv.org/pdf/2612.13504v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, and compositional reasoning. Finally, we train WorldGround3D, a VLM-based model that interprets visual and language prompts and decodes the complete target set in parallel. WorldGround3D achieves leading results on WorldGround3D-Bench, outperforming the strongest baseline by 11.0 ODS. Notably, it also generalizes to conventional 3D detection: WorldGround3D remains on par with the state-of-the-art WildDet3D on Omni3D, while surpassing it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet.
+Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Exemplar Selector retains representative original KV entries for visual detail. At each attention computation, each head reads its assigned memory form -- exemplars, summaries, or both -- allowing different heads to draw on these complementary forms of history selectively. To select the memory structure for each attention head, we propose Response-based Head Allocation alongside Summary Codec training. For each head, we measure how exemplar-only, summary-only, and joint memory change its attention response relative to full history. These response errors and each memory form's KV storage guide candidate assignments, evaluated using whole-model response error and video quality with the backbone frozen. On WBench, AptMem achieves higher aggregate quality than the evaluated memory-reduction baselines and comparable quality to full-history KV. Separate profiling shows lower latency and peak GPU memory than full-history KV.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4726a3eb-fa
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c1b4264e-a9
+
+---
+
+### 14. Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale
+
+- **ArXiv ID**: [2612.13449v1](https://arxiv.org/abs/2612.13449v1)
+- **作者**: Nicola Cogotti
+- **发布时间**: 2026-12-09
+- **分类**: cs.IR, cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.13449v1](https://arxiv.org/pdf/2612.13449v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded single-shot enterprise work. Current RAG and GraphRAG systems still produce confabulated values at rates exceeding 10% on real enterprise queries. Our headline results: (i) a 4B model on local hardware passes 125/125 on an enterprise certification battery over three production corpora, with zero confabulated values; (ii) the production system nearly doubles cross-domain bridge discovery over flat retrieval at the 2B edge class, with the advantage largest exactly where on-premises deployments operate; (iii) on a 1,000-question public multi-hop benchmark, the production configuration -- local 35B on the agentic path -- is the best of four path x model cells (85.15% content accuracy), matching the companion paper's frontier-API cell (84.95%) at zero per-token cost; zero of 4,000 answers are classified ungrounded; (iv) on two held-out corpora never seen -- enterprise SEC filings and research papers -- the same 4B system reaches 83.3% correct-or-partial, nine times the bare 4B (9.2%) and 6.3 points above flat retrieval, with zero confabulated values. Verifiability on the adversarial TAT-QA sample: 89% of correct answers traceable to source, versus 56% for conventional retrieval. All measurements come from one deployment across seven domains, with no per-domain tuning.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: e23f535d-bb
+
+---
+
+### 15. OfficeRL: Training Office-Editing Agents via Verified Task Synthesis
+
+- **ArXiv ID**: [2612.13448v1](https://arxiv.org/abs/2612.13448v1)
+- **作者**: Mingxuan Li, Jingbo Zhou, Le Zhang, Dejing Dou, Hua Wu
+- **发布时间**: 2026-12-09
+- **分类**: cs.AI, cs.CL, cs.HC
+- **PDF**: [https://arxiv.org/pdf/2612.13448v1](https://arxiv.org/pdf/2612.13448v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c336cc47-6a
 
 ---
