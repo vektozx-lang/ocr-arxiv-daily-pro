@@ -1,300 +1,300 @@
-# OCR arXiv Daily Pro — 2026-12-16
+# OCR arXiv Daily Pro — 2026-12-17
 
 > 自动生成，共收录 **15** 篇高相关论文
 
-> 时间窗口：2026-12-15 09:10 - 2026-12-16 09:10 (Asia/Shanghai)
+> 时间窗口：2026-12-16 09:10 - 2026-12-17 09:10 (Asia/Shanghai)
 
 ---
 
 ## 📊 今日综合分析
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 2ebbcae0-ed
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: f0a65d68-b6
 
 ---
 
 ## 📄 论文详情
 
-### 1. Modular OCR Using Web Scraping Data
+### 1. GlyphTune: Controlling Stroke Deformation for Chinese Semantic Typography
 
-- **ArXiv ID**: [2612.24110v1](https://arxiv.org/abs/2612.24110v1)
-- **作者**: Guy Gisfan, Eli O. David, Nathan S. Netanyahu
-- **发布时间**: 2026-12-15
-- **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.24110v1](https://arxiv.org/pdf/2612.24110v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-This paper explores the effectiveness of traditional (modular) Optical Character Recognition (OCR) pipelines compared to Large Vision Language Models (LVLMs), particularly in terms of robustness, accuracy, and resource efficiency. We propose leveraging web-generated datasets to train OCR systems, highlighting the rich diversity of layouts, styles, and linguistic variations offered by web content. Our approach shows that web scraping with smart augmentations can generate diverse OCR training datasets for training modular OCR. Acquiring website screenshots for modular OCR training has yet to be explored and requires precise word localization for training the word detection model. This differs from many LVLMs, which are mostly trained end-to-end to extract full text. Experimental evaluations demonstrate that even though we trained our OCR pipeline on design website templates for developers rather than real public websites, we achieved competitive and even superior results with the state-of-the-art LVLM-based models and superior results in noisy and distorted scenarios, while requiring fewer computational resources for training and inference. These findings underscore the long-lasting relevance of modular OCR systems in diverse and resource-constrained settings. Although LVLMs present advantages in handling diverse and generalized tasks, their use is unnecessary for the OCR task, where modular pipelines excel in terms of efficiency and performance.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: fbb4e4ad-da
-
----
-
-### 2. Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering
-
-- **ArXiv ID**: [2612.24132v1](https://arxiv.org/abs/2612.24132v1)
-- **作者**: Songjie Wu, Jingru Tan, Dongxing Mao, Alex Jinpeng Wang
-- **发布时间**: 2026-12-15
-- **分类**: cs.CV, cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.24132v1](https://arxiv.org/pdf/2612.24132v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Autoregressive (AR) models have emerged as a unified framework for vision-language understanding and generation, demonstrating strong semantic planning and instruction-following capabilities. However, AR models remain less reliable than diffusion models in text rendering. Discrete visual tokenizers discard local details during vector quantization (VQ), while prior work mainly addresses this issue by designing stronger tokenizers, which typically requires retraining or adapting the AR backbone when the tokenizer interface changes. We take a fundamentally different route: mapping internal VQ-domain features into a continuous VAE latent space for more faithful reconstruction. Specifically, we propose Discrete-to-Continuous Latent Mapping (D2CM), a plug-and-play latent mapping framework that alleviates the tokenizer-side reconstruction bottleneck without modifying the pretrained AR model or tokenizer. D2CM injects complementary VQ-domain features into a frozen diffusion backbone through a ControlNet-style residual pathway, leveraging its latent generative prior without finetuning the backbone. Since only the post-hoc mapping branch is trained, D2CM substantially reduces the training cost compared with AR retraining or training a new tokenizer. Experiments across Janus Pro, TAR-7B, and Lumina-mGPT with LlamaGenVQ and ChameleonVQ show that D2CM consistently improves OCR-oriented text fidelity while preserving reconstruction quality. For example, D2CM improves OCR accuracy from 56.62% to 80.10% on StyledTextVisionBlend with fine-tuned Janus Pro at 512 resolution, and from 35.72% to 50.06% on StyledTextSynth with fine-tuned Lumina-mGPT at 1024 resolution.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3f2c2732-30
-
----
-
-### 3. SELFPro: Single Image to Editable Element-Level Facade Programs
-
-- **ArXiv ID**: [2612.25137v1](https://arxiv.org/abs/2612.25137v1)
-- **作者**: Jiyeon Han, Hiroo Maruyama, Lang Sheng Yun, Ali Mahdavi-Amiri, Hao Richard Zhang
+- **ArXiv ID**: [2612.26518v1](https://arxiv.org/abs/2612.26518v1)
+- **作者**: Kunchong Shi, Jing Zhang
 - **发布时间**: 2026-12-16
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.25137v1](https://arxiv.org/pdf/2612.25137v1)
+- **PDF**: [https://arxiv.org/pdf/2612.26518v1](https://arxiv.org/pdf/2612.26518v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-We present SELFPro, an inverse procedural modeling method that recovers an editable facade program from a single image, capturing both the global layout and the detailed structure of individual elements. Unlike prior approaches limited to predefined assets or restricted parametric forms, SELFPro introduces a hierarchical representation combining facade-level layouts with element-level domain-specific languages (DSLs) for expressive modeling of complex window, balcony, and oriel forms. To recover this representation, SELFPro combines automatic structural type identification with specialized inference schemes for different facade elements, leveraging architectural repetition and symmetry. By associating repeated instances with shared parametric programs, our method enables fine-grained and consistent editing of facade elements alongside global structural modifications. Compared with a prior parametric baseline, our method offers greater expressiveness and improved structure recovery. Against the frontier model GPT-6 Astra Light, SELFPro places facade elements comparably and recovers window pane structure more accurately, while producing programs that need far fewer changes per edit, at about one-ninth the runtime.
+Scene-level Chinese semantic typography requires strokes to depict objects while retaining the structural cues for character recognition. We present GlyphTune, a vector optimization framework that couples reference-based geometric regularization with diffusion-based semantic guidance on shared editable Bezier paths. Structure-Preserving Deformation Regularization (SPDR) combines point-, skeleton-, and region-level geometric regularization to regulate control-point placement, stroke-core coverage, and regional foreground occupancy, respectively. Path-Selective Score Distillation (PSSD) uses supplied role--stroke associations to select and independently render path subsets for role-conditioned masked distillation, restricting each local branch's direct gradients to its selected paths. Joint optimization with scene-level diffusion guidance produces editable SVG components. Ablations support complementary roles for core coverage and occupancy control and show an incremental role-level alignment gain from PSSD. GlyphTune achieves the highest mean scene- and role-level image--text alignment scores among the evaluated methods and improves OCR accuracy over ScDiff by 7.40 percentage points. The code of GlyphTune is available at the following address: https://github.com/JingVIPLab/GlyphTune.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 6ce195bc-d8
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c6e66072-5c
 
 ---
 
-### 4. CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context
+### 2. Quantifying the Violin Channel of Minima to Assess Potential Length Reduction
 
-- **ArXiv ID**: [2612.25099v1](https://arxiv.org/abs/2612.25099v1)
-- **作者**: Xuan Zhong Feng, Keying Lyu, Anas H. Alzahrani
-- **发布时间**: 2026-12-16
-- **分类**: cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.25099v1](https://arxiv.org/pdf/2612.25099v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evidence-to-Decision records, drafts recommendations, and performs quality review before rendering a guideline. The design separates deterministic clinical logic from language model tasks. Rules determine recommendation strength, outcome grouping, and traceability checks, whereas the language model supports extraction, narrative annotation, recommendation prose, and adversarial review. Across six tasks and eight model configurations, the benchmark reported mean check pass rates of 100% for evidence-to-recommendation consistency and 28.2% for MID use. A separate retrospective audit of 11 archived outputs found that all 16 numeric threshold records linked to decision records, but only five linked to a recommendation. No reference conclusion was available for comparing recommendation direction in those 11 outputs. These results demonstrate the feasibility of an auditable drafting workflow and identify checks that still require expert interpretation.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 436c1589-62
-
----
-
-### 5. Query Likelihood, Three Decades Later
-
-- **ArXiv ID**: [2612.25077v1](https://arxiv.org/abs/2612.25077v1)
-- **作者**: Nour Jedidi, Sahel Sharifymoghaddam, Lingwei Gu, Jimmy Lin
-- **发布时间**: 2026-12-16
-- **分类**: cs.IR
-- **PDF**: [https://arxiv.org/pdf/2612.25077v1](https://arxiv.org/pdf/2612.25077v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Nearly three decades ago, Ponte and Croft proposed a language modeling approach to information retrieval where relevance was reinterpreted in terms of query generation probabilities. At the core of their approach was the estimation of query likelihood: the probability $\Pr(Q \mid D)$ that a language model (LM) estimated from a document $D$ would "generate" the observed query $Q$. While language models have advanced considerably since Ponte and Croft's work, the field has largely moved away from this approach. In this paper, we revisit query likelihood, asking a simple question: How effective is query likelihood when estimated with modern transformer LMs? To stay true to the unsupervised nature of Ponte and Croft's original approach, we use a "pure" LM that has undergone only next-token pre-training on unstructured text. To this end, we introduce transformer Query Likelihood (tQL), which estimates query likelihood directly using a decoder-only transformer LM pre-trained entirely from scratch. We apply tQL as a component within relevance-based LMs (i.e., RM1 and RM3) and as a standalone query likelihood reranker, two "classic" language modeling approaches in information retrieval where estimating $\Pr(Q \mid D)$ plays a central role. Using a "pure" transformer LM with just 0.6B parameters, we show that tQL can (1) substantially improve the estimation of relevance-based LMs and (2) serve as an effective unsupervised pointwise reranker. Taken together, our findings demonstrate that advances in language modeling have indeed led to substantial improvements in query likelihood estimation.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a0c00d95-c7
-
----
-
-### 6. Decoding Face Verification Decisions: A Locally Interpretable Boosted Features Approach in Video Archive Documentation
-
-- **ArXiv ID**: [2612.24950v1](https://arxiv.org/abs/2612.24950v1)
-- **作者**: Martin Winter, Helmut Neuschmied, Werner Bailer
-- **发布时间**: 2026-12-16
-- **分类**: cs.CV, cs.LG, cs.MM
-- **PDF**: [https://arxiv.org/pdf/2612.24950v1](https://arxiv.org/pdf/2612.24950v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Film and video archives hold vast collections of historically relevant content, and the (co-)appearance of specific persons is often one of the most interesting properties. However, while archive documentation often only provides a list of persons on item level, it is often desired to have more detailed metadata, describing which person is depicted in the content (and if so, where). So in this extended version of our conference paper from CBMI 2023 we obtain a set of sample images from web searches based on person names mentioned in the documentation, perform a face verification task using an AI-based method to determine whether (and where) a person appears in the content and furthermore analyse the influence of different proposed process conditions and types of errors in automated face sample retrieval on the end-to-end performance of the face verification process. In an additional step we propose to give the user deeper insights into the success or failure of the entire verification process and thus we apply our recently published explanation method for face verification from EUVIP 2022 to study how the explainability quality performance changes when applying it to completely different dataset. Furthermore, in addition to previous work in this extended version we also analyse the generalization capabilities of the explainability approach when transferring it between different databases, analyse and enhance the results, and study the contributions regarding different parts of the face for positive and negative verifications. Finally we show several explanation examples and present an improved visualization method for the explanations obtained.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7dad01e6-f6
-
----
-
-### 7. Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges
-
-- **ArXiv ID**: [2612.24877v1](https://arxiv.org/abs/2612.24877v1)
-- **作者**: Peichun Hua
-- **发布时间**: 2026-12-16
-- **分类**: cs.IR
-- **PDF**: [https://arxiv.org/pdf/2612.24877v1](https://arxiv.org/pdf/2612.24877v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Retrievers decide which documents reach a user or a language model in search and retrieval-augmented generation (RAG). A growing body of work shows that retrievers also score documents by how they are written or presented, a tendency we call form bias. They may favor model-generated text over human text, short passages over long ones, evidence placed early in a document, literal term overlap, and particular surface formats. These preferences propagate downstream: they shape which sources a generator reads and cites, how much human-written content remains visible as generated pages enter the corpus, and what an evaluation concludes about a system. Although the empirical evidence is extensive, it remains scattered across studies that test isolated signals on different corpora and metrics, while rewriting a page with a language model simultaneously alters its provenance, length, style, and fluency. This survey organizes the literature by the manipulated signal, the pipeline stage that responds to it, and the outcome used to establish bias. We review evidence for each preference across model families, compare competing causal accounts, show that exposure, ranking quality, citations, and answer accuracy can diverge, and organize mitigations by their point of intervention. We conclude with open problems that existing work has not resolved, including retrievers retrained on polluted corpora, multi-step retrieval agents, adaptive content producers, and what a fair retriever should normatively prefer. A continuously maintained paper list is available at https://github.com/sarendis56/Awesome-Form-Bias-IR-RAG.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 51df5a63-ab
-
----
-
-### 8. ReSight: Agentic Tracking for Referring Video Object Segmentation
-
-- **ArXiv ID**: [2612.25148v1](https://arxiv.org/abs/2612.25148v1)
-- **作者**: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi
-- **发布时间**: 2026-12-16
-- **分类**: cs.CV, cs.AI
-- **PDF**: [https://arxiv.org/pdf/2612.25148v1](https://arxiv.org/pdf/2612.25148v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7c2162f8-cf
-
----
-
-### 9. MapSplat: Feed-Forward Geometry Beyond Visible Surfaces
-
-- **ArXiv ID**: [2612.25145v1](https://arxiv.org/abs/2612.25145v1)
-- **作者**: Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber, Tarasha Khurana...
-- **发布时间**: 2026-12-16
+- **ArXiv ID**: [2612.27155v1](https://arxiv.org/abs/2612.27155v1)
+- **作者**: Philémon Beghin, Anne-Emmanuelle Ceulemans, François Glineur
+- **发布时间**: 2026-12-17
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.25145v1](https://arxiv.org/pdf/2612.25145v1)
+- **PDF**: [https://arxiv.org/pdf/2612.27155v1](https://arxiv.org/pdf/2612.27155v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or "2.6D" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for "cheaply" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.
+Historical instruments of the violin family have undergone various morphological modifications since the Baroque period. The most common are reductions in width and length, carried out to conform to dimensional standards that emerged during the 18th century. Identifying such alterations is of major interest for organology, yet length reduction in particular remains difficult to detect: the modifications are subtle, instruments have aged and deformed over centuries, and no quantitative geometric method has so far been proposed for this purpose. This paper introduces a data-driven approach for the geometric characterisation of length reduction, based on the channel of minima (the shallow groove running along the contour of violin plates). A regularised smoothing spline is fitted to the raw channel points extracted from photogrammetric 3D models, and the distance between the fitted curve and the plate contour is computed as a function of arc length along the channel. The resulting distance profiles reveal a characteristic convergence of the channel towards the plate contour near the extremities of reduced instruments, consistent with the geometric consequence of material removal. Several scalar features are derived from these profiles and their distributions are examined across a corpus of 25 violins and violas from the Musical Instruments Museum (MIM, Brussels). While the profiles provide a visually compelling geometric signature of length reduction, the overlap between reduced and non-reduced instruments prevents clear automatic discrimination.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: d27c7833-18
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0994b37b-64
 
 ---
 
-### 10. SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards
+### 3. Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering
 
-- **ArXiv ID**: [2612.25141v1](https://arxiv.org/abs/2612.25141v1)
-- **作者**: Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel
-- **发布时间**: 2026-12-16
-- **分类**: cs.CV, cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.25141v1](https://arxiv.org/pdf/2612.25141v1)
+- **ArXiv ID**: [2612.27085v1](https://arxiv.org/abs/2612.27085v1)
+- **作者**: Dai Ba Nguyen, Tin Van Huynh, Kiet Van Nguyen, Ngan Luu-Thuy Nguyen
+- **发布时间**: 2026-12-17
+- **分类**: cs.CL, cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.27085v1](https://arxiv.org/pdf/2612.27085v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.
+Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold evidence and includes two no-answer regimes, in which the model should abstain. ViOMuRe contains 5,452 LLM-generated items in six domains. All scores are computed on a human-audited gold set of 188 items (121 answerable items from 53 question clusters, 29 distractor-only and 38 no-context items), and the remaining items form a silver release for development and training. Our results also suggest that the LLM verifier we tested is not sufficient on its own for such items, because it missed most errors that require reasoning across passages. Evaluating 13 models, we find that correct answers often do not cite their support statement by statement. Exploratory analyses suggest that, for the most accurate models, this is mainly a matter of where citations are placed, which an instruction to cite every statement largely corrects, whereas more of the failures of less accurate models are unsupported or missing citations. Citation scores therefore depend on both the citation rule and the prompt, and we recommend that benchmarks report both. The data, labels and code will be released when the article is accepted.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 6ea79d75-e7
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 5a53d844-3c
 
 ---
 
-### 11. Tour the World Using Internet Photos
+### 4. From Macro to Micro: Intent-Aware Micro-Assessment Generation
 
-- **ArXiv ID**: [2612.25140v1](https://arxiv.org/abs/2612.25140v1)
-- **作者**: Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang
+- **ArXiv ID**: [2612.26970v1](https://arxiv.org/abs/2612.26970v1)
+- **作者**: Aashish Pandey, Ram Dantu
+- **发布时间**: 2026-12-17
+- **分类**: cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.26970v1](https://arxiv.org/pdf/2612.26970v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem. The framework evaluates generated sets across five interpretable dimensions: intent preservation, conceptual coverage, atomicity, redundancy, and semantic drift. These signals govern targeted refinement, adaptive stopping, and best-set selection without requiring gold-standard decompositions or additional model training. Experiments on 400 university assessment questions generate 1,200 micro-assessments using Llama-3.1-70B-Instruct and embedding-based semantic evaluation. The framework accepts 79.25% of initial sets without refinement, requiring an average of 1.30 generator invocations and 9.60 documented total LLM invocations per source question. Among flagged sets, atomicity improves from 0.62 to 0.81, while semantic drift decreases from 0.46 to 0.32. Compared with matched no-feedback resampling, feedback-guided selection yields higher descriptive atomicity and lower redundancy, although the composite difference is not statistically significant (p = 0.061). Method-blind human evaluation yields an overall quality score of 4.2 out of 5, while post hoc Bloom taxonomy and proficiency annotations achieve 92% and 89% agreement with human labels, respectively. External validation on the BREAK dataset provides evidence of structural transferability. The proposed framework establishes an interpretable quality-control architecture for constrained language generation and selective decomposition refinement under weak supervision.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1892cbc2-98
+
+---
+
+### 5. The Finite Convex Geometry of Text Embeddings
+
+- **ArXiv ID**: [2612.26809v1](https://arxiv.org/abs/2612.26809v1)
+- **作者**: Ryunosuke Abe, Takatomi Kubo, Kazushi Ikeda
 - **发布时间**: 2026-12-16
+- **分类**: cs.LG, cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.26809v1](https://arxiv.org/pdf/2612.26809v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+How is linearly readable semantic information organized within embedding spaces, and which aspects are shared across models? Linear decodability alone does not characterize geometric organization, and even identical predictive behavior leaves coordinate ambiguity in learned representations. We focus on convex combinations, which commute with affine transformations and readouts while preserving mixture coefficients. This motivates geometric analysis via affine readouts within models and testing whether independently fitted models share convex structure without estimating coordinate alignment. Using archetypal analysis, we construct finite convex representations with a small set of archetypes estimated within the data's convex hull from embedding geometry alone. In multiple embedding models, this convex approximation largely preserves classification performance and relative score structure across labels. Although individual archetypes are selective for specific labels, almost all documents are represented by convex mixtures of archetypes with different predicted labels. These mixtures outperform discrete assignment to a single archetype and reflect continuous inter-label structure. In cross-model comparisons, matching independently fitted archetypes solely via mixture coefficients on shared documents reveals geometric correspondence among strongly matched pairs and shared relative readout score profiles across labels. Transferring mixture coefficients onto matched archetypes of another model predicts its relative scores, thus extending this correspondence to the document level. These results suggest that the organization of linearly readable semantic information is reflected in the finite convex geometry of text embeddings, and that this structure is partly shared across models. Finite convex representation thus offers a geometric framework for analyzing the shared semantic structure.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: f1e4f9fb-a3
+
+---
+
+### 6. SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages
+
+- **ArXiv ID**: [2612.27083v1](https://arxiv.org/abs/2612.27083v1)
+- **作者**: Avyav Kumar Singh, Alejo López-Ávila, Jose Luis Cantarero Delgado, Carlos Moral-Rubio, Rodrigo Agerri...
+- **发布时间**: 2026-12-17
+- **分类**: cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.27083v1](https://arxiv.org/pdf/2612.27083v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-refusal, UR). We introduce SPAL-EU, a benchmark of 7,901 synthetic minimal pairs, LLM-generated and automatically verified in twelve European languages, six of them low-resource. In half of the pairs, the safe twin keeps the alarming wording of the harmful one, which probes OR, while in the other half the harmful twin keeps an ordinary wording to probe UR. We evaluate 23 models on 181,723 answers, labelled by two LLM judges whose verdicts we combine with a stacked classifier calibrated to 1,122 human labels. We show that OR and UR trade off across models (Spearman's $ρ=-0.76$ in high-resource languages), i.e., models that refuse least are the ones that comply most with harmful requests (34.0% against 12.1% for the eight models with the lowest and highest OR). In low-resource languages, models refuse harmful requests less often (52.5% against 62.2%), partly due to incoherent answers, while coherent answers comply more often with harmful requests, fully or partially (41.9% against 36.7%). Overall, scoring only one side favours models that fail the other side.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: f582608c-24
+
+---
+
+### 7. Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+
+- **ArXiv ID**: [2612.27231v1](https://arxiv.org/abs/2612.27231v1)
+- **作者**: Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng...
+- **发布时间**: 2026-12-17
+- **分类**: cs.CV, cs.AI, cs.MM
+- **PDF**: [https://arxiv.org/pdf/2612.27231v1](https://arxiv.org/pdf/2612.27231v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8cecd10d-ca
+
+---
+
+### 8. Cardea: Learning How Much Robot Policies Should Rely on Imagination
+
+- **ArXiv ID**: [2612.27229v1](https://arxiv.org/abs/2612.27229v1)
+- **作者**: Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu...
+- **发布时间**: 2026-12-17
+- **分类**: cs.RO, cs.CV
+- **PDF**: [https://arxiv.org/pdf/2612.27229v1](https://arxiv.org/pdf/2612.27229v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard tasks, outperforming the best endpoint policies (59.7%) and best-of-three fixed gate oracle (61.3%). On a real robot, Cardea (45%) also outperforms both fixed policies (25.0% and 30.0%). Moreover, the learned gates reveal how the reliance on the imagined future changes as the state evolves. Code and models will be released at https://orangesodahub.github.io/Cardea/
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a7d57178-05
+
+---
+
+### 9. OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning
+
+- **ArXiv ID**: [2612.27228v1](https://arxiv.org/abs/2612.27228v1)
+- **作者**: Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani
+- **发布时间**: 2026-12-17
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.25140v1](https://arxiv.org/pdf/2612.25140v1)
+- **PDF**: [https://arxiv.org/pdf/2612.27228v1](https://arxiv.org/pdf/2612.27228v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.
+Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 342ff108-92
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 50334e8b-a3
 
 ---
 
-### 12. BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
+### 10. MOSAIC: Benchmarking Late-Bound Robotic Manipulation
 
-- **ArXiv ID**: [2612.25139v1](https://arxiv.org/abs/2612.25139v1)
-- **作者**: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek
-- **发布时间**: 2026-12-16
+- **ArXiv ID**: [2612.27226v1](https://arxiv.org/abs/2612.27226v1)
+- **作者**: Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt...
+- **发布时间**: 2026-12-17
+- **分类**: cs.RO, cs.AI, cs.CV
+- **PDF**: [https://arxiv.org/pdf/2612.27226v1](https://arxiv.org/pdf/2612.27226v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 04b8efbf-53
+
+---
+
+### 11. NanoRelive: Interactive Video Replay in Real Time
+
+- **ArXiv ID**: [2612.27224v1](https://arxiv.org/abs/2612.27224v1)
+- **作者**: Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll, Yuliang Xiu
+- **发布时间**: 2026-12-17
+- **分类**: cs.CV
+- **PDF**: [https://arxiv.org/pdf/2612.27224v1](https://arxiv.org/pdf/2612.27224v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: ad9d9621-64
+
+---
+
+### 12. Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+
+- **ArXiv ID**: [2612.27215v1](https://arxiv.org/abs/2612.27215v1)
+- **作者**: Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour...
+- **发布时间**: 2026-12-17
 - **分类**: cs.CV, cs.LG
-- **PDF**: [https://arxiv.org/pdf/2612.25139v1](https://arxiv.org/pdf/2612.25139v1)
+- **PDF**: [https://arxiv.org/pdf/2612.27215v1](https://arxiv.org/pdf/2612.27215v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.
+Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0a62d1b3-8a
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 74b3b0c2-e8
 
 ---
 
-### 13. OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy
+### 13. Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness
 
-- **ArXiv ID**: [2612.25136v1](https://arxiv.org/abs/2612.25136v1)
-- **作者**: Tianye Ding, Qixing Huang, Georgios Pavlakos
-- **发布时间**: 2026-12-16
+- **ArXiv ID**: [2612.27210v1](https://arxiv.org/abs/2612.27210v1)
+- **作者**: Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen
+- **发布时间**: 2026-12-17
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.25136v1](https://arxiv.org/pdf/2612.25136v1)
+- **PDF**: [https://arxiv.org/pdf/2612.27210v1](https://arxiv.org/pdf/2612.27210v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which the anatomical skeleton itself must be inferred from a single image, including which landmarks are applicable, how they connect, where they lie, and whether their locations can be reliably established. We propose OSKA, a training-free agentic framework that leverages the anatomical knowledge of vision-language models (VLMs) to construct image-specific skeletons. Rather than predicting the entire skeleton at once, OSKA first identifies anatomical parts and their connections, then progressively grounds individual landmarks using local visual evidence and previously established structure, withholding coordinates that the image does not support. We further introduce VerteSkel, an expert-adjudicated benchmark spanning 100 vertebrate species across ten body plans. Our experiments reveal that directly prompting a frontier VLM frequently fails to localize anatomical joints, even when their identities are provided. Without a predefined landmark schema, OSKA achieves 58.7% joint coverage, compared with 47.2% for direct prediction using the same VLM and 57.9% for individual annotators scored against the adjudicated reference. With the reference landmark inventory provided, OSKA improves joint coverage from 48.4% to 61.2%. Project website: https://jerrygcding.github.io/oska/
+Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, in which coding agents generate images through structured scene construction, physical rendering, and iterative refinement. Despite its interpretability, editability, and verifiability, code-based image generation exhibits a substantial photorealism gap. We argue that much of this realism gap is a harness gap. To bridge it, we introduce a photographic agentic harness integrating three essential components: a physical world, a photographic camera, and a critical eye. The harness enables physically grounded scene construction, photographic rendering, and feedback-driven code refinement, without generative models or external assets. Across four frontier coding agents and 12,790 real photographs from ten ImageNet-1K scene categories, CEVR reduces KD-DINOv2 by 41-61% and CMMD by 4-17% relative to a Canvas2D harness. Although a realism gap remains, our findings highlight the potential of CEVR and establish agentic harness design as a promising direction for photorealistic image generation. Code is available at https://github.com/Jiacheng8/CEVR.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 2c876bdd-2e
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 9086d6a6-7e
 
 ---
 
-### 14. Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation
+### 14. LidarCity: LiDAR Simulation in a Procedurally Generated World
 
-- **ArXiv ID**: [2612.25124v1](https://arxiv.org/abs/2612.25124v1)
-- **作者**: Kevin Sheridan, Andrea Cohen, True Price, Akash Bapat, Luc Oth
-- **发布时间**: 2026-12-16
+- **ArXiv ID**: [2612.27206v1](https://arxiv.org/abs/2612.27206v1)
+- **作者**: Anastasiia Lelekova, Alexandra Ovsyannikova, Anastasiia Leskova, Daniil Baryshev, Maksim Petukhov...
+- **发布时间**: 2026-12-17
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.25124v1](https://arxiv.org/pdf/2612.25124v1)
+- **PDF**: [https://arxiv.org/pdf/2612.27206v1](https://arxiv.org/pdf/2612.27206v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Visual disambiguation ,differentiating images of similar structures or places, remains a critical challenge in 3D reconstruction from photo collections. Recent works have successfully used geometrically pretrained representations as a foundation for pairwise visual disambiguation. However, their effectiveness for the task remains insufficiently understood. We introduce R2R, a method for multi-view visual disambiguation that leverages geometric pretraining at its core. Through data and model scaling ablations, we show that pairwise visual disambiguation performance predictably improves with the pairwise reconstruction performance of the pretrained backbone. We also explore how geometric pretraining impacts out-of-domain generalization for pairwise visual disambiguation and its implications for data efficiency. We demonstrate the effectiveness of multi-view visual disambiguation for the task of outlier frame rejection, where R2R is 4x faster while being more precise than the next best method. Additionally, we show that R2R's built-in multi-view guided matching can be used to improve camera pose estimation AUC at 3° by 28%.
+We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: (1) real driving sequences are reconstructed as 3D scenes, (2) high-quality assets are extracted from these reconstructions, and (3) the procedural generator is automatically tuned for each region. To produce a LiDAR scan, we generate a static scene with the tuned procedural model, insert animated dynamic assets, and perform raycasting. We validate our results on the KITTI-360 and Waymo Open datasets and demonstrate that our approach achieves competitive results while being significantly faster at inference time and using less than 4% of the training data. Our source code and video visualizations are available at https://zyrianov.org/lidarcity.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 9d33d227-b1
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1d31cf65-93
 
 ---
 
-### 15. Theta: A Foundation Model of Neural Networks
+### 15. Perceptually Uniform Sliders for 3D Editing
 
-- **ArXiv ID**: [2612.25075v1](https://arxiv.org/abs/2612.25075v1)
-- **作者**: Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw...
-- **发布时间**: 2026-12-16
-- **分类**: cs.LG, cs.AI, cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.25075v1](https://arxiv.org/pdf/2612.25075v1)
+- **ArXiv ID**: [2612.27192v1](https://arxiv.org/abs/2612.27192v1)
+- **作者**: David Serrano-Lozano, Duygu Ceylan, Yannick Hold-Geoffroy, Iliyan Georgiev, Javier Vazquez-Corral...
+- **发布时间**: 2026-12-17
+- **分类**: cs.GR, cs.CV
+- **PDF**: [https://arxiv.org/pdf/2612.27192v1](https://arxiv.org/pdf/2612.27192v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.
+Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, where equal slider steps produce equal perceptual change. Our method has two parts. First, an image-guided editor builds the maximum-strength endpoint. We lift the edited render of the asset to 3D and merge with the input, so that only the regions touched by the edit are regenerated. Second, we recast 3D morphing as a slider rather than interpolation. Each intermediate asset is generated independently and anchored to both endpoints. Reproducing both endpoints exactly preserves object identity and removes jumps between adjacent steps. Because each intermediate asset is generated independently of its neighbors, stops can be placed at perceptually uniform intervals. We further introduce the first benchmark for continuous 3D editing, where our sliders show improved uniformity and monotonicity over existing methods, while achieving the highest edit fidelity among compared 3D editors. Finally, our sliders are composable, meaning several instructions can be combined, and can be easily ported to other 3D generators.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: fcb49e69-78
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a8cc563c-1e
 
 ---
