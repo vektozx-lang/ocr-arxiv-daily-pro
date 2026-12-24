@@ -1,289 +1,297 @@
 [
   {
-    "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
-    "arxiv_id": "2612.36904v1",
-    "link": "https://arxiv.org/abs/2612.36904v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.36904v1",
+    "title": "The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates",
+    "arxiv_id": "2612.38585v1",
+    "link": "https://arxiv.org/abs/2612.38585v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38585v1",
     "authors": [
-      "Ahmed Sheikh",
-      "Hima Umayya",
-      "Ahmed El-Naggar",
-      "Zain Ul Abideen Tariq",
-      "Farhan Chak",
-      "Mowafahouseh"
+      "Fabio Mariani",
+      "Helmut Graser",
+      "B. Ann Tlusty",
+      "Annemarie Friedrich"
     ],
-    "published": "2026-12-22T12:20:03Z",
+    "published": "2026-12-23T08:37:32Z",
     "categories": [
-      "cs.CY",
-      "cs.AI"
+      "cs.CV",
+      "cs.CL"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1190f5a9-bf"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a6d8df39-e1"
   },
   {
-    "title": "PanelPatch: Editing Manga Layouts through Dialogue",
-    "arxiv_id": "2612.36238v1",
-    "link": "https://arxiv.org/abs/2612.36238v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.36238v1",
+    "title": "Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model",
+    "arxiv_id": "2612.39360v1",
+    "link": "https://arxiv.org/abs/2612.39360v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39360v1",
     "authors": [
-      "Jiaming Liu",
-      "Yuze Sun",
-      "Xuhui Li",
-      "Jun Tang"
+      "Phurinat Polasa",
+      "Thanapon Thanadunpremdet",
+      "Pattarapol Vanitchayakitpaiboon",
+      "Phatthanasak Kraiduang",
+      "Kritpawit Soongswang",
+      "Narabodee Rodjananant",
+      "Phasin Petluechai",
+      "Saksorn Ruangtanusak"
     ],
-    "published": "2026-12-22T03:58:42Z",
+    "published": "2026-12-23T15:36:44Z",
     "categories": [
-      "cs.AI"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: d13efa29-bd"
-  },
-  {
-    "title": "AURA: An Autonomous Retouching Agent with Photographic Visual Thinking",
-    "arxiv_id": "2612.37436v1",
-    "link": "https://arxiv.org/abs/2612.37436v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37436v1",
-    "authors": [
-      "Shuaizheng Liu",
-      "Fangzhou Han",
-      "Jiarong Liao",
-      "Yujing Sun",
-      "Lingchen Sun",
-      "Ruibin Li",
-      "Xinyu Wei",
-      "Jie Liang",
-      "Hui Zeng",
-      "Xindong Zhang",
-      "Lei Zhang"
-    ],
-    "published": "2026-12-22T16:37:15Z",
-    "categories": [
+      "cs.CL",
       "cs.CV"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4184dfc9-76"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7bc1bac8-8d"
   },
   {
-    "title": "DualLog: Dual View Log Envelope Features for Multimodal EEG-EMG Classification",
-    "arxiv_id": "2612.36401v1",
-    "link": "https://arxiv.org/abs/2612.36401v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.36401v1",
+    "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+    "arxiv_id": "2612.39449v1",
+    "link": "https://arxiv.org/abs/2612.39449v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39449v1",
     "authors": [
-      "Jun-Young Kim",
-      "Ji-Hoon Heo",
-      "Byung-Kwan Ko"
+      "Xiyao Wang",
+      "Peijiang Yuan",
+      "Haoran Wang",
+      "Feng Su"
     ],
-    "published": "2026-12-22T06:47:33Z",
-    "categories": [
-      "cs.AI"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 863566f0-7b"
-  },
-  {
-    "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
-    "arxiv_id": "2612.36676v1",
-    "link": "https://arxiv.org/abs/2612.36676v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.36676v1",
-    "authors": [
-      "Zahra Bayramli",
-      "Elvin Mammadov",
-      "Ilhama Novruzova",
-      "Kamila Aliyeva",
-      "Mirakram Aghalarov"
-    ],
-    "published": "2026-12-22T09:55:00Z",
-    "categories": [
-      "cs.AI"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 49be8344-a6"
-  },
-  {
-    "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
-    "arxiv_id": "2612.37547v1",
-    "link": "https://arxiv.org/abs/2612.37547v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37547v1",
-    "authors": [
-      "Dao Sy Duy Minh",
-      "Tran Chi Nguyen",
-      "Trung-Kiet Huynh",
-      "Phu-Hoa Pham",
-      "Phu Quy Nguyen Lam",
-      "Long Tran-Thanh"
-    ],
-    "published": "2026-12-22T17:32:51Z",
+    "published": "2026-12-23T16:23:43Z",
     "categories": [
       "cs.CV",
-      "cs.LG"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 6d9d9485-03"
-  },
-  {
-    "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
-    "arxiv_id": "2612.37492v1",
-    "link": "https://arxiv.org/abs/2612.37492v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37492v1",
-    "authors": [
-      "Hanqi Su",
-      "Chenrui Fan",
-      "Jay Lee"
-    ],
-    "published": "2026-12-22T17:08:36Z",
-    "categories": [
-      "cs.MA",
-      "cs.IR"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: b0d9eead-80"
-  },
-  {
-    "title": "Correlation structures in English through the lens of large language models",
-    "arxiv_id": "2612.37392v1",
-    "link": "https://arxiv.org/abs/2612.37392v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37392v1",
-    "authors": [
-      "Colin Scheibner",
-      "Lindsay M. Smith",
-      "William Bialek"
-    ],
-    "published": "2026-12-22T16:18:14Z",
-    "categories": [
-      "cond-mat.stat-mech",
-      "cs.CL",
-      "physics.bio-ph",
-      "q-bio.NC"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 07c3a7fc-0f"
-  },
-  {
-    "title": "Info-Store: Multimodal Information Stores for Long Context Compression",
-    "arxiv_id": "2612.37363v1",
-    "link": "https://arxiv.org/abs/2612.37363v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37363v1",
-    "authors": [
-      "Anastasios Tsetsilas",
-      "Soroush Seifi",
-      "Rahaf Aljundi"
-    ],
-    "published": "2026-12-22T16:02:58Z",
-    "categories": [
       "cs.AI"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 567c0f8f-28"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7326ecb4-8e"
   },
   {
-    "title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
-    "arxiv_id": "2612.37322v1",
-    "link": "https://arxiv.org/abs/2612.37322v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37322v1",
+    "title": "FormaMem: Quality-Cost Trade-offs in Mixed Text-Image Memory",
+    "arxiv_id": "2612.38334v1",
+    "link": "https://arxiv.org/abs/2612.38334v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38334v1",
     "authors": [
-      "Sara Mazaheri",
-      "Ali Dadashzadeh",
-      "Arash Niroomand Alankesh",
-      "Renata Dividino"
+      "Alvin Liu",
+      "Cheng Zhou",
+      "Yingchun Li",
+      "Amy Song",
+      "Leong He",
+      "Felix Li"
     ],
-    "published": "2026-12-22T15:40:14Z",
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 7939b4ee-eb"
-  },
-  {
-    "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
-    "arxiv_id": "2612.37620v1",
-    "link": "https://arxiv.org/abs/2612.37620v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37620v1",
-    "authors": [
-      "Duong Minh Le",
-      "Wei Xu",
-      "Alan Ritter"
-    ],
-    "published": "2026-12-22T18:09:46Z",
+    "published": "2026-12-23T05:00:16Z",
     "categories": [
       "cs.CL"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: f3dcc654-f6"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: dfebc7e1-50"
   },
   {
-    "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-    "arxiv_id": "2612.37754v1",
-    "link": "https://arxiv.org/abs/2612.37754v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37754v1",
+    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "arxiv_id": "2612.39723v1",
+    "link": "https://arxiv.org/abs/2612.39723v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39723v1",
     "authors": [
-      "Kyungwon Cho",
-      "Byungjun Kim",
-      "Shengze Wang",
-      "Taeksoo Kim",
-      "Hyunsoo Cha",
-      "Alex Trevithick",
-      "Shalini De Mello",
-      "Hanbyul Joo"
+      "Konstantinos Sarantinos",
+      "Gregory Sarantinos"
     ],
-    "published": "2026-12-22T18:59:59Z",
+    "published": "2026-12-23T18:46:32Z",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3ba14bae-4c"
+  },
+  {
+    "title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
+    "arxiv_id": "2612.38426v1",
+    "link": "https://arxiv.org/abs/2612.38426v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38426v1",
+    "authors": [
+      "Kosuke Takahashi",
+      "Hayato Aida",
+      "Kazuki Miyawaki",
+      "Sumire Nakagawa",
+      "Yasutomo Kimura",
+      "Kazuma Kadowaki",
+      "Akio Kobayashi",
+      "Masahiro Otomo",
+      "Junichi Ishihara",
+      "Kenta Baba"
+    ],
+    "published": "2026-12-23T06:28:06Z",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4fd10706-c6"
+  },
+  {
+    "title": "Composed Document Image Retrieval via Edit-Localized Patch Prediction",
+    "arxiv_id": "2612.38339v1",
+    "link": "https://arxiv.org/abs/2612.38339v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38339v1",
+    "authors": [
+      "Samyak Rawlekar",
+      "Yuanwei Wu",
+      "Zhiyuan Ruan",
+      "Paribesh Regmi",
+      "Pallav Patel",
+      "Hongcheng Wang",
+      "Narendra Ahuja"
+    ],
+    "published": "2026-12-23T05:03:39Z",
+    "categories": [
+      "cs.CV",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 91d8617a-0d"
+  },
+  {
+    "title": "ALBUM: Asset Localization By Unified Matching",
+    "arxiv_id": "2612.39740v1",
+    "link": "https://arxiv.org/abs/2612.39740v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39740v1",
+    "authors": [
+      "Huachen Gao",
+      "Xin Zhang",
+      "Youjia Zhang",
+      "Sibo Wu",
+      "Wending Zhou",
+      "Binbin Liu",
+      "Anpei Chen"
+    ],
+    "published": "2026-12-23T18:52:55Z",
     "categories": [
       "cs.CV"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3d4a77e0-1d"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4d113707-26"
   },
   {
-    "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
-    "arxiv_id": "2612.37755v1",
-    "link": "https://arxiv.org/abs/2612.37755v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37755v1",
+    "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "arxiv_id": "2612.39708v1",
+    "link": "https://arxiv.org/abs/2612.39708v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39708v1",
     "authors": [
-      "Chaohao Yang",
-      "Jin Hong Moon",
-      "Anand Bhattad"
+      "Yosef Sokol"
     ],
-    "published": "2026-12-22T18:59:59Z",
+    "published": "2026-12-23T18:37:52Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 82ab2456-e5"
+  },
+  {
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "arxiv_id": "2612.39690v1",
+    "link": "https://arxiv.org/abs/2612.39690v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39690v1",
+    "authors": [
+      "Leszek Sliwko"
+    ],
+    "published": "2026-12-23T18:30:34Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: d57d8b4d-d5"
+  },
+  {
+    "title": "When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification",
+    "arxiv_id": "2612.39584v1",
+    "link": "https://arxiv.org/abs/2612.39584v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39584v1",
+    "authors": [
+      "Anastasia Agafina",
+      "Dmitry Ryabtsev",
+      "Hadi Saleh",
+      "Kamilla Gazizullina"
+    ],
+    "published": "2026-12-23T17:35:03Z",
     "categories": [
       "cs.CV"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 31a59c4a-28"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1ce086aa-8c"
   },
   {
-    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-    "arxiv_id": "2612.37753v1",
-    "link": "https://arxiv.org/abs/2612.37753v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37753v1",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "arxiv_id": "2612.39578v1",
+    "link": "https://arxiv.org/abs/2612.39578v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39578v1",
     "authors": [
-      "Minghui Guo",
-      "Linghao Liu",
-      "Meng Luo",
-      "Bobo Li",
-      "Hao Fei"
+      "Yuxue Yang",
+      "Chenjie Cao",
+      "Yisu Zhang",
+      "Xuhui Zuo",
+      "Yuyang Yin",
+      "Junta Wu",
+      "Lue Fan",
+      "Chunchao Guo",
+      "Tengfei Wang",
+      "Zhaoxiang Zhang"
     ],
-    "published": "2026-12-22T18:59:58Z",
+    "published": "2026-12-23T17:32:44Z",
     "categories": [
       "cs.CV"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 9679c2c1-cc"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1f97ec30-f9"
   },
   {
-    "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
-    "arxiv_id": "2612.37752v1",
-    "link": "https://arxiv.org/abs/2612.37752v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.37752v1",
+    "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+    "arxiv_id": "2612.39410v1",
+    "link": "https://arxiv.org/abs/2612.39410v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39410v1",
     "authors": [
-      "Zihang Lai",
-      "Tom Monnier",
-      "Andrea Vedaldi"
+      "Pranav Vinodh"
     ],
-    "published": "2026-12-22T18:59:56Z",
+    "published": "2026-12-23T16:04:14Z",
     "categories": [
-      "cs.CV"
+      "cs.CL"
     ],
     "score": 10,
-    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c8636610-2b"
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 376b933e-b6"
+  },
+  {
+    "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
+    "arxiv_id": "2612.39351v1",
+    "link": "https://arxiv.org/abs/2612.39351v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39351v1",
+    "authors": [
+      "Hein Min Thu",
+      "Phoo Phoo Thit",
+      "Pyae Bhone Moe",
+      "Aye Hninn Khine"
+    ],
+    "published": "2026-12-23T15:31:12Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: b800fc37-ec"
+  },
+  {
+    "title": "From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval",
+    "arxiv_id": "2612.39255v1",
+    "link": "https://arxiv.org/abs/2612.39255v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39255v1",
+    "authors": [
+      "Ao Zhou",
+      "Zechen Sun",
+      "Zhiwei Jiang",
+      "Zifeng Cheng",
+      "Haoru Chen",
+      "Qing Gu"
+    ],
+    "published": "2026-12-23T14:53:04Z",
+    "categories": [
+      "cs.IR",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 70cdddeb-a0"
   }
 ]
