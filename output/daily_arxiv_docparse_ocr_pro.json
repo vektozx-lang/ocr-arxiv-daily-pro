@@ -1,1 +1,292 @@
-[]
+[
+  {
+    "title": "SealSense: Spatially Supervised Seal Text Recognition with Constrained Entity Correction",
+    "arxiv_id": "2612.44173v1",
+    "link": "https://arxiv.org/abs/2612.44173v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44173v1",
+    "authors": [
+      "Fanwei Zhu",
+      "Chaosheng Zhu",
+      "Junhao Ji",
+      "Zulong Chen",
+      "Zhangfeng Huang",
+      "Zhibo Yang",
+      "Zhao Li",
+      "Hong Wen",
+      "Jianfeng Dong"
+    ],
+    "published": "2026-12-28T03:21:49Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: ee313ee0-58"
+  },
+  {
+    "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+    "arxiv_id": "2612.44501v1",
+    "link": "https://arxiv.org/abs/2612.44501v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44501v1",
+    "authors": [
+      "Kailin Huang",
+      "Junxi Wu",
+      "Bin Chen",
+      "Hao Wu",
+      "Shu-Tao Xia"
+    ],
+    "published": "2026-12-28T08:46:38Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 52de7b67-e3"
+  },
+  {
+    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+    "arxiv_id": "2612.45136v1",
+    "link": "https://arxiv.org/abs/2612.45136v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45136v1",
+    "authors": [
+      "Tianyi Xiong",
+      "Chenxi Liu",
+      "Chunyuan Deng",
+      "Jinfa Huang",
+      "Kaiyu Zhang",
+      "Xiaofang Wang",
+      "Ramani Duraiswami",
+      "Xiaoyu Sun",
+      "Shuyan Dong"
+    ],
+    "published": "2026-12-28T16:49:40Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: cd98aa33-ce"
+  },
+  {
+    "title": "Placebos Pass as Active Treatments in Published Cell Screens",
+    "arxiv_id": "2612.45108v1",
+    "link": "https://arxiv.org/abs/2612.45108v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45108v1",
+    "authors": [
+      "Dushan N. Wadduwage"
+    ],
+    "published": "2026-12-28T16:30:45Z",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 302eae2b-f3"
+  },
+  {
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "arxiv_id": "2612.45073v1",
+    "link": "https://arxiv.org/abs/2612.45073v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45073v1",
+    "authors": [
+      "Travis Lelle"
+    ],
+    "published": "2026-12-28T16:03:37Z",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 95139255-d5"
+  },
+  {
+    "title": "Ruri v2 and v3: Scaling Synthetic Training Data for Japanese Text Embeddings",
+    "arxiv_id": "2612.45014v1",
+    "link": "https://arxiv.org/abs/2612.45014v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45014v1",
+    "authors": [
+      "Hayato Tsukagoshi",
+      "Ryohei Sasano"
+    ],
+    "published": "2026-12-28T15:30:44Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: abd6b940-35"
+  },
+  {
+    "title": "An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support",
+    "arxiv_id": "2612.44854v1",
+    "link": "https://arxiv.org/abs/2612.44854v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44854v1",
+    "authors": [
+      "Shiyao Xie",
+      "Pengwei Shao",
+      "Xiantong Zou",
+      "Ziyue Zhang",
+      "Yundongxu Xiao",
+      "Xiaoyu Sun",
+      "Jian Du"
+    ],
+    "published": "2026-12-28T13:45:37Z",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 2b675385-7e"
+  },
+  {
+    "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+    "arxiv_id": "2612.44844v1",
+    "link": "https://arxiv.org/abs/2612.44844v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44844v1",
+    "authors": [
+      "Minghao Wu",
+      "Weixuan Wang",
+      "Yuchun Fan",
+      "Jiangnan Li",
+      "Ruize Gao",
+      "Jialong Tang",
+      "Haoran Wei",
+      "Alexandra Birch",
+      "Baosong Yang"
+    ],
+    "published": "2026-12-28T13:37:39Z",
+    "categories": [
+      "cs.CL"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1069c8e2-e3"
+  },
+  {
+    "title": "Normal-Guided Seeding and Selective Gaussian Mapping for Training-Free Open-Vocabulary 3D Occupancy Prediction",
+    "arxiv_id": "2612.44764v1",
+    "link": "https://arxiv.org/abs/2612.44764v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44764v1",
+    "authors": [
+      "Shizhang Fanga",
+      "Jianming Weia",
+      "Qi Zheng"
+    ],
+    "published": "2026-12-28T12:34:38Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: e00ba8e0-ec"
+  },
+  {
+    "title": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+    "arxiv_id": "2612.44887v1",
+    "link": "https://arxiv.org/abs/2612.44887v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.44887v1",
+    "authors": [
+      "Dmitrii Korotaev",
+      "Ilya Rogatov",
+      "Mikhail Sadovskiy",
+      "Alina Tomkevich",
+      "Anna Antipova",
+      "Artem Tarasov",
+      "Anna Shabanova"
+    ],
+    "published": "2026-12-28T14:08:09Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 2c8c6428-69"
+  },
+  {
+    "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+    "arxiv_id": "2612.45206v1",
+    "link": "https://arxiv.org/abs/2612.45206v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45206v1",
+    "authors": [
+      "Yanfeng Liu",
+      "Xingyu Chen",
+      "Pinhan Fu",
+      "Yanlun Peng",
+      "Xianda Guo"
+    ],
+    "published": "2026-12-28T17:34:38Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c7444701-a0"
+  },
+  {
+    "title": "Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second",
+    "arxiv_id": "2612.45186v1",
+    "link": "https://arxiv.org/abs/2612.45186v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45186v1",
+    "authors": [
+      "Hao Xuan Zhang",
+      "Zhengbo Zou"
+    ],
+    "published": "2026-12-28T17:22:37Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a9eae88e-cb"
+  },
+  {
+    "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
+    "arxiv_id": "2612.45179v1",
+    "link": "https://arxiv.org/abs/2612.45179v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45179v1",
+    "authors": [
+      "Mehran Tarif",
+      "Mohsen Saadatpour",
+      "Davide Quaglia"
+    ],
+    "published": "2026-12-28T17:19:11Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 71236a52-2c"
+  },
+  {
+    "title": "SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds",
+    "arxiv_id": "2612.45159v1",
+    "link": "https://arxiv.org/abs/2612.45159v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45159v1",
+    "authors": [
+      "Luis Denninger",
+      "Dominik Muhle",
+      "Daniel Cremers"
+    ],
+    "published": "2026-12-28T17:05:15Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: eaa5f18e-14"
+  },
+  {
+    "title": "SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition",
+    "arxiv_id": "2612.45140v1",
+    "link": "https://arxiv.org/abs/2612.45140v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.45140v1",
+    "authors": [
+      "Wiktor Barańczyk",
+      "Paweł Kapusta",
+      "Piotr Duch"
+    ],
+    "published": "2026-12-28T16:54:25Z",
+    "categories": [
+      "cs.CV",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "score": 10,
+    "zh_summary": "LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 0d190b09-8f"
+  }
+]
