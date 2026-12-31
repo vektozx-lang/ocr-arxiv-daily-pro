@@ -1,300 +1,300 @@
-# OCR arXiv Daily Pro — 2026-12-30
+# OCR arXiv Daily Pro — 2026-12-31
 
 > 自动生成，共收录 **15** 篇高相关论文
 
-> 时间窗口：2026-12-29 09:10 - 2026-12-30 09:10 (Asia/Shanghai)
+> 时间窗口：2026-12-30 09:10 - 2026-12-31 09:10 (Asia/Shanghai)
 
 ---
 
 ## 📊 今日综合分析
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 4e4a1d15-1a
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1f89d6d0-40
 
 ---
 
 ## 📄 论文详情
 
-### 1. OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading
+### 1. FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents
 
-- **ArXiv ID**: [2612.46110v1](https://arxiv.org/abs/2612.46110v1)
-- **作者**: Hehao Qin, Zhuo Sun, Rui Su, Yang Yang, Guanjun Jiang...
-- **发布时间**: 2026-12-29
-- **分类**: cs.CL, cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.46110v1](https://arxiv.org/pdf/2612.46110v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unexpected position, or identify only one of two emotions in a poem. Comparing the response with a single solution cannot reliably distinguish these cases. We introduce OpenGradeBench, a reference-free benchmark for grading handwritten Chinese K-12 responses from images. Its nine-subject taxonomy organizes 45 answer operations into three task families, where experienced teachers use curriculum guides to link four verdicts (correct, incorrect, partially correct, and unanswered) to credited evidence, errors, and omissions. On 1,302 answered targets with OCR and layout permitted, the best-performing model achieves 72.2% accuracy. Across the two base models, rubric proposal and application account for 603 of 798 stage-attributed disagreements (75.6%). To address this gap, we propose a rubric-first grading framework in which the grader first proposes explicit item-specific scoring rubrics and then verifies the student's response point by point against each criterion to assign calibrated credit. Building on this framework, we construct a 250K mixed training dataset (158K open-response and 92K determinate examples) and train compact 35B and 125B graders. With the same open-response prompt before and after training, accuracy rises from 55.6% to 68.4% at 35B and from 59.5% to 68.6% at 125B. Code and data: https://anonymous.4open.science/r/OpenGradeBench.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3eea71a1-4d
-
----
-
-### 2. PanGlyph: Expanding VLMs to the long tail of writing systems
-
-- **ArXiv ID**: [2612.45915v1](https://arxiv.org/abs/2612.45915v1)
-- **作者**: Raphael Merx, Richa Tiwari, Trevor Cohn, Raj Dabre
-- **发布时间**: 2026-12-29
-- **分类**: cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.45915v1](https://arxiv.org/pdf/2612.45915v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Much of the world's writing lives in printed documents, which offer a breadth and quality of data that web pages sometimes lack. Yet most vision-language models (VLMs) read fewer than ten scripts well, and OCR evaluation rarely goes beyond Latin and Chinese. We introduce WOCR, a language-parallel OCR benchmark in 63 languages and 25 scripts, and a recipe that extends a VLM to 25 scripts while improving how it reads hard pages with dense text, deformations or other artefacts. We fine-tune the vision encoder and language model on synthetic pages of the new scripts, separately train the model with reinforcement learning to use a tool that rotates, crops and enhances the image, and average the two models' weights to keep both skills. Applied to Gemma 4, the recipe raises character accuracy on the non-Latin subset of WOCR from 86.8% to 95.9%, on par with Gemini-3.8-Flash, and improves tool-assisted reading of real document pages by 8 points. The gains carry over to real documents in low-resource scripts, to a smaller model and to another model family.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: ae017fc2-a8
-
----
-
-### 3. Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation
-
-- **ArXiv ID**: [2612.47078v1](https://arxiv.org/abs/2612.47078v1)
-- **作者**: Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle
+- **ArXiv ID**: [2612.47992v1](https://arxiv.org/abs/2612.47992v1)
+- **作者**: Guoliang Xu, Pengyue Lu, Zhuoran Zhao, Yunfei Du, Hang Wang...
 - **发布时间**: 2026-12-30
-- **分类**: cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.47078v1](https://arxiv.org/pdf/2612.47078v1)
+- **分类**: cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.47992v1](https://arxiv.org/pdf/2612.47992v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. A rigorous experimentation is carried out over a test collection of realistic cases from industrial governance documentation in energy domain, dedicatedly built for this work. We verify the tendency of LLMs to sufficiently align with persuasive statements, where sycophancy phenomena manifests as a double-edge sword. While it enables incorporating domain-specific external knowledge into an LLM to complement its powerful generative abilities, it also allows for undesired manipulation of the generated response, either malicious or unintentional. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.
+Misreading content or mismatching evidence in financial documents---where numbers and clauses carry strict business meanings---can distort analytical conclusions. Effective processing must therefore faithfully preserve the original content and structure while grounding downstream judgments and calculations in traceable source evidence. We propose FinixDoc 2.0, which combines the document parsing model FinixDoc-VL with Agentic FinixDoc, an agent execution framework for complex financial document understanding, balancing reliable parsing with evidence-grounded comprehension. In version 2.0, FinixDoc-VL strengthens post-training and targets repetitive generation in full-page transcription. On FinixDocBench, the 0.8B-parameter FinixDoc-VL achieves an overall score of 86.57 (out of 100), ranking first among the compared models. For inference performance, we apply a speculative decoding strategy for acceleration, achieving a 3.54$\times$ speedup over autoregressive decoding. To enhance hard-case training and speed up model iteration, offline case evaluation and online parser are organized into a recursive self-improvement pipeline that trades tokens for accuracy, enabling co-evolution between online and offline stages. In addition, built upon FinixDoc-VL's transcription outputs, Agentic FinixDoc links every cited passage and numerical value used in calculations to its location in the source document, and verifies citations upon answer submission so that both conclusions and computation steps are auditable and traceable. We release a complex financial document benchmark covering ultra-long insurance policy terms and massive cash-value tables. Compared with other general-purpose agent architectures, Agentic FinixDoc balances answer accuracy and evidence completeness on this benchmark.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 88a7e58b-e7
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 6cf0f398-ae
 
 ---
 
-### 4. Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization
+### 2. OCR Without Neural Nets
 
-- **ArXiv ID**: [2612.47005v1](https://arxiv.org/abs/2612.47005v1)
-- **作者**: Juncheng Zhou, Yizhuo Jia, Zexuan Yan, Yicheng Bao, Kunquan Li...
+- **ArXiv ID**: [2612.47867v1](https://arxiv.org/abs/2612.47867v1)
+- **作者**: Xingsong Ye, Yanglin Huang, Pinxuan Chen, Yuanjie Chen, Zhixian Li...
+- **发布时间**: 2026-12-30
+- **分类**: cs.CV, cs.AI
+- **PDF**: [https://arxiv.org/pdf/2612.47867v1](https://arxiv.org/pdf/2612.47867v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins. With fonts as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across three public benchmarks, while Tesseract leads overall. The value of an explicit model extends beyond its accuracy. We can trace a transcription back to the image and test competing explanations for an error. We release the full implementation and a browser demo so that anyone can study how the system works and build on it.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: b47b606b-62
+
+---
+
+### 3. PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction
+
+- **ArXiv ID**: [2612.48894v1](https://arxiv.org/abs/2612.48894v1)
+- **作者**: Tangtangfang Fang
+- **发布时间**: 2026-12-31
+- **分类**: cs.CV, cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.48894v1](https://arxiv.org/pdf/2612.48894v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the source. Asking multimodal language models to jointly perform adjudication and verbatim serialization couples distinct failure modes, causing omissions, numeric drift, and malformed markup. We study a model-agnostic output interface that separates these responsibilities: the model expresses decisions over provenance-scoped handles (referencing source lines, inspected table grids, host-compiled expressions, and revision-bound citation candidates), while a deterministic host runtime materializes and verifies the document. We instantiate this interface in PaperGlass on scientific PDFs targeting self-contained, reflowable HTML, where real-browser inspection directly verifies rendered mathematics, link navigation, and narrow-viewport layout. With the same interface, locally deployed Qwen4-35B-A3B and Qwen3.8 Flash Next both achieve 100% full-article delivery, up from 0% under single-pass conversion. Both backends reach zero-false-positive citation F1 (98.2% and 97.9%), 100% cross-page join F1, table TEDS above 96%, and zero page-level horizontal overflow across all tested viewports. In a controlled formula serialization study, switching from direct MathML to host-compiled LaTeX cuts mean output tokens per session by 61.4% on Qwen4-35B-A3B and 66.1% on Qwen3.8 Flash Next. Code and evaluation artifacts are available at https://github.com/xiaoran007/PaperGlass.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: dd5f1603-07
+
+---
+
+### 4. SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data
+
+- **ArXiv ID**: [2612.48813v1](https://arxiv.org/abs/2612.48813v1)
+- **作者**: Luxshan Thavarasa, Krishnakumar Lainitha, Sivasuthan Sukumar, Piratheepan Mathivathanan, Jubeerathan Thevakumar
+- **发布时间**: 2026-12-31
+- **分类**: cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.48813v1](https://arxiv.org/pdf/2612.48813v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a corpus of Sri Lankan Tamil with 295.9M words from 119 sources. It covers regional, community and Sri Lankan Tamil diaspora news, and parliamentary, official, religious and heritage text, and records each document's source. We report three findings. First, Sri Lankan and diaspora sites supply 9-12% of Tamil words in three multilingual web corpora (FineWeb2, HPLT v2, GlotCC), close to Sri Lanka's speaker share, yet none labels this text. Second, quality filters, which discard text that a reference language model finds unusual, remove Sri Lankan news 3.0-5.6 times as often as Indian news when we re-implement them with 4-gram reference models. Third, in news writing the two varieties differ modestly overall. The difference is near-categorical for most words that name shared referents, such as police and hospital, and in four families of conventions: loan spelling, word-initial vowels, formal vocabulary and grammatical markers. A classifier separates the varieties on unseen outlets after names, institutions and these words are masked (macro-F1 0.97), although a topic effect is not ruled out. We release our corpus, SLTC, with a tokenizer, a spell checker and a word completer trained on it.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 6f0d9f6d-c9
+
+---
+
+### 5. BVV-TKN: Corpus-Free Synthesis of Specialized Multilingual BPE Tokenizers
+
+- **ArXiv ID**: [2612.48750v1](https://arxiv.org/abs/2612.48750v1)
+- **作者**: Andrey Bochkov
+- **发布时间**: 2026-12-31
+- **分类**: cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.48750v1](https://arxiv.org/pdf/2612.48750v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Published language model tokenizers encode structural information acquired during large-scale vocabulary construction. We investigate whether this information can be reused to synthesize multilingual byte-level Byte Pair Encoding (BPE) tokenizers without access to the original training corpora or additional frequency-based tokenizer training. We analyze 19 published tokenizer artifacts representing 13 distinct canonical byte vocabularies. Their union contains 591,902 unique byte sequences, whereas only 37,405 occur in every examined vocabulary. We show that vocabulary aggregation can eliminate intermediate sequences required for binary byte-level construction and evaluate a deterministic UTF-8 prerequisite recovery procedure. We introduce BVV-ASM, a budget-constrained synthesis method combining normalized cross-tokenizer rank evidence, event-driven dependency scheduling, and optional script-balanced vocabulary allocation. A specialized tokenizer containing 130,816 ordinary entries achieves 4.678 macro bytes per token on held-out Russian, English, and Chinese Wikipedia documents, compared with 4.505 for the strongest evaluated source tokenizer. This corresponds to a 3.68\% reduction in normalized token cost. Relative to unbalanced synthesis, specialization reduces target-language token cost by 7.95\% while increasing cost by 2.08\% across forty additional languages. We additionally construct an executable 581,816-entry BPE tokenizer from a recovered inventory of 585,741 entries, realizing 99.33\% of its candidate vocabulary. On the primary test set, ordered BPE exceeds the exact same-vocabulary minimum token count by 1.20\%. These results demonstrate the feasibility of reusing published tokenizer structure for specialized vocabulary synthesis.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a311bed6-35
+
+---
+
+### 6. Infographics as a Visual Language: Learning through Context and Reconstruction
+
+- **ArXiv ID**: [2612.48212v1](https://arxiv.org/abs/2612.48212v1)
+- **作者**: Jinrui Yang, Xueqing Deng, Yuanze Lin, Zhuohao Li, Steve Yves...
 - **发布时间**: 2026-12-30
 - **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.47005v1](https://arxiv.org/pdf/2612.47005v1)
+- **PDF**: [https://arxiv.org/pdf/2612.48212v1](https://arxiv.org/pdf/2612.48212v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Modern text-to-image diffusion models control image layout precisely, yet systematically fail when prompts specify directions relative to human anatomy or an oriented object, collapsing the subject's intrinsic Frame of Reference (FoR) into the camera frame. To evaluate and address this issue, we ground directional language via 2D human pose keypoints and 3D orientation and depth perception to build a multi-frame training dataset and FoR-Bench, a unified benchmark spanning anatomical binding and oriented-object relations, but find that SFT yields limited gains. Through a denoising margin probe, we reveal that swapping directional words alters the full-image denoising loss about 0.1%, a weak signal easily drowned out by global reconstruction, yet concentrated in localized regions and high-noise timesteps. To amplify this weak spatial signal, we propose frame-decoupled contrastive caption optimization: under shared images and noise, we flip directional tokens within only one reference frame at a time to form hard negative captions without cross-frame interference, and apply a soft-hinge margin loss over localized regions and high-noise timesteps. Our method boosts FoR-Bench Strict accuracy by 17.23 points over SFT to 62.00%, cuts collapse from 44.46% to 18.50%, and transfers to FoR-T2I and GenSpace while preserving GenEval quality. All code, model, and benchmark will be publicly released.
+Advances in multimodal models have improved chart understanding and image generation, yet it remains unclear how well these models capture the relationships that make an infographic meaningful. Infographics communicate through a visual language in which numerical values, text, and graphical elements complement and constrain one another. We introduce CoReL (Contextual Reconstruction Learning), a data construction and pretraining recipe for learning infographic visual language through contextual reconstruction. CoReL organizes learning around three complementary tasks---Numerical Reasoning, Numerical Rendering, and Contextual Synthesis---that connect numerical meaning, visual expression, and contextual compatibility. We build InfoContext, a training corpus of 1.7M images containing 49M annotated regions, including 27M numerical-text bounding boxes and 22M graphical bounding boxes. We introduce InfoContext-Bench, a human-annotated benchmark spanning the three tasks. Both resources will be made publicly available. We apply CoReL to an existing unified understanding-and-generation model through element-masked reconstruction and evaluate its performance across the three tasks. This objective requires the model to comprehensively capture the visual context, particularly the relationships among the visible visual components, the text, and the masked region. Experiments reveal substantial limitations in existing public models, whereas our model consistently achieves stronger performance across all three tasks. Beyond element reconstruction, numerical-reasoning pretraining with CoReL further improves downstream chart question answering on both BAGEL and Qwen, with consistent gains across benchmarks. These results establish contextual reconstruction as an effective framework for learning infographic visual language, with benefits extending from element completion to reasoning across chart elements.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8821a99b-6b
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8d99a7fb-a9
 
 ---
 
-### 5. An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives
+### 7. The Plankton Imaging Format (PIF): A Common Format, Library and Toolkit for Harmonizing Image Data across Instruments and Deployments
 
-- **ArXiv ID**: [2612.46971v1](https://arxiv.org/abs/2612.46971v1)
-- **作者**: Maria Batrakova, Ana Miguel Simões, João Abrantes, Pedro Gouveia, João Santinha
+- **ArXiv ID**: [2612.49013v1](https://arxiv.org/abs/2612.49013v1)
+- **作者**: Ankita Vaswani, Christina Hübers, Simon-Martin Schröder, Joelle Habib, Ole Johannsen...
+- **发布时间**: 2026-12-31
+- **分类**: cs.CV, cs.DB
+- **PDF**: [https://arxiv.org/pdf/2612.49013v1](https://arxiv.org/pdf/2612.49013v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+To investigate plankton and particle dynamics in terms of species diversity, ecosystem health, and carbon fluxes, a variety of in situ imaging systems and benchtop instruments have been developed and deployed worldwide, with billions of images generated to date. However, each device generates data with its own format and metadata information, hindering integrative global mapping and monitoring efforts. To overcome this bottleneck, we propose the Plankton Imaging Format, PIF. PIF comprises a metadata schema that meets the demands of marine and freshwater biodiversity- and biogeochemistry analyses, along with a physical file format that allows scalable processing on high performance computing systems. To facilitate the adoption of PIF, we ship it with a thoroughly documented, comprehensive harmonization library, piflib. We invite the community to engage and jointly develop it further towards broad consensus and streamlined integrative analyses, including comprehensive global mapping and monitoring.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: d158612b-19
+
+---
+
+### 8. PAMPA: Photos And Multilingual Polygon Annotations
+
+- **ArXiv ID**: [2612.48898v1](https://arxiv.org/abs/2612.48898v1)
+- **作者**: Noé Y. Flandre, Ananthu Aniraj, Roberto Interdonato, Hugo Riffaud de Turckheim, Sara Beery...
+- **发布时间**: 2026-12-31
+- **分类**: cs.CV, cs.CL
+- **PDF**: [https://arxiv.org/pdf/2612.48898v1](https://arxiv.org/pdf/2612.48898v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: f32719c1-f4
+
+---
+
+### 9. Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations
+
+- **ArXiv ID**: [2612.48794v1](https://arxiv.org/abs/2612.48794v1)
+- **作者**: Tz-Huan Hsu, Jimmy Lin
+- **发布时间**: 2026-12-31
+- **分类**: cs.IR
+- **PDF**: [https://arxiv.org/pdf/2612.48794v1](https://arxiv.org/pdf/2612.48794v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Visual document retrieval is dominated by dense retrievers that map textual queries and page images into a shared embedding space for semantic matching. While learned sparse retrievers may offer greater search efficiency and require less storage than their dense counterparts, a substantial gap in one-shot retrieval effectiveness remains. Motivated by prior findings that more capable agents can narrow the effectiveness gap between lexical and dense retrieval in textual agentic search, we ask: Is learned sparse retrieval with inverted indexes sufficient for agentic search over visual documents? We extend Piika, a BM25-based search agent for text, to retrieve page images from an inverted index of learned sparse representations and to crop them for fine-grained inspection. We show that Piika with GPT-6.1-Terra and V-SPLADE-Efficient is competitive with strong one-shot dense baselines on ViDoRe v1 and surpasses them on the more challenging ViDoRe v2 and out-of-distribution query sets. Piika achieves its largest gains over one-shot V-SPLADE-Efficient on sets containing non-English queries, where the effectiveness gap between sparse and dense retrieval is widest. Overall, our results suggest that learned sparse retrieval with inverted indexes is sufficient for effective agentic search over visual documents.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a27da687-08
+
+---
+
+### 10. Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory
+
+- **ArXiv ID**: [2612.48768v1](https://arxiv.org/abs/2612.48768v1)
+- **作者**: Konstantinos Sarantinos, Gregory Sarantinos
+- **发布时间**: 2026-12-31
+- **分类**: cs.LG, cs.CL, cs.IR
+- **PDF**: [https://arxiv.org/pdf/2612.48768v1](https://arxiv.org/pdf/2612.48768v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Language models keep their weights fixed after pretraining and cannot absorb new documents on their own. Continued fine-tuning and weight editing risk overwriting earlier skills and leave traces after deletion, and standard retrieval systems store readable text beside large dense indexes and external rerankers. Here we separate query routing and native reranking from payload storage to test how much performance comes from neural weights and how much comes from the surrounding index. Simeron Recall pairs Haar-rotated spherical codes, keyed lexical Bloom filters and frozen-model reranking with two interchangeable stores, an authenticated compressed vault and a phase-locked binary weight bank. Within linear weight superposition, Bussgang sign quantization lets wider binary weights outperform higher-precision banks at every fixed byte budget. Evaluated on SQuAD, Wikipedia, six official BEIR benchmarks, long-context retrieval and a million stored facts, the two backends expose a sharp storage boundary. Replacing the binary bank with the compressed vault preserves retrieval and question-answering accuracy in a much smaller file, while outperforming weighted SQLite full-text stores on four open embedders in both accuracy and same-CPU server latency with zero plaintext leaks. Prompt-bucketed reranking runs faster than gigabyte cross-encoders on compiled GPUs, though generic relevance prompts hurt counter-argument retrieval on ArguAna. Default bucketed writes and CPU scans remain slower than unencrypted single-row updates and larger graph indexes, and reranking dips slightly on an older seven-billion model.
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: b366e599-b6
+
+---
+
+### 11. Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering
+
+- **ArXiv ID**: [2612.48583v1](https://arxiv.org/abs/2612.48583v1)
+- **作者**: Yeb Havinga
 - **发布时间**: 2026-12-30
 - **分类**: cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.46971v1](https://arxiv.org/pdf/2612.46971v1)
+- **PDF**: [https://arxiv.org/pdf/2612.48583v1](https://arxiv.org/pdf/2612.48583v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal and Abdominal Radiology recommendations, reviewed by a senior radiology resident, guided rule-based generation of structured records, of which 1,000 were selected by stratified sampling. To simulate reporting variation, the records incorporate conditional missing values, implicit nulls and unit conversions from cm to mm. Narratives were generated with GPT-4.1 and audited with DeepSeek-R1-0528, which rewrote those with major mismatches (n=14). Human review covered the generation rules and 20 structured-narrative pairs. Six model configurations (one proprietary, five open-weight) were scored on extracting the structured fields from a pre-release version of the corpus. Results: The released CSV file pairs 1,000 narratives with 25 structured target fields; code and metadata are open. Mean F1 ranged from 0.68 to 0.91 across the 24 categorical and numeric fields and from 0.70 to 0.91 across the mandatory subset, and cosine similarity for the single free-text field from 0.85 to 0.92; Phi-4, BioMistral-7B-DARE and Llama-3.3-70B-Instruct performed within 0.03 F1 of the proprietary baseline. Discussion: The corpus targets post-interpretation structuring of the radiologist's documented narrative and contains text only. Agreement with generated labels does not establish accuracy on real clinical narratives. Conclusion: The framework and corpus provide an openly available synthetic resource for stress-testing narrative-to-schema extraction, pending validation on real reports.
+We present dmbert, four 1,024-token Dutch ModernBERT encoders (230M and 317M parameters) pretrained from scratch in JAX/Flax for ~162B tokens on either Dutch CulturaX or an opt-out-filtered Dutch FineWeb-2 subset that excludes domains with machine-readable text-and-data-mining (TDM) reservations and redacts personal-data patterns. Pre-registered 230M ablations show that a minimal recipe---15% single-token masking, a two-pass warmup-stable-decay schedule, and float32 attention logits with a $10^{-4}$ masked-token z-loss for bfloat16 stability---matches or outperforms more complex span-denoiser mixtures, multi-head denoisers, low-masking cooldowns, instruction-masked decay phases, and corpus rehydration on downstream fine-tuning. At 230M parameters, training on opt-out-filtered FineWeb-2 rather than CulturaX lowers NLI, QA, and NER scores by 1.7--3.0 points (roughly half from corpus choice and half from opt-out filtering); scaling on the exact same filtered corpus to 317M recovers nearly the entire gap, yielding an openly accessible Dutch encoder with no measurable training-document memorization.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 212185ba-44
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 6111eb72-43
 
 ---
 
-### 6. AfriCC: A Community-Seeded, Quality-Filtered Common Crawl Corpus for 254 African Languages
+### 12. Self-Supervised Variational Diffusion with Temporal Tucker Modeling for Hyperspectral Image Restoration
 
-- **ArXiv ID**: [2612.46969v1](https://arxiv.org/abs/2612.46969v1)
-- **作者**: Idris Abdulmumin, Atnafu Lambebo Tonja, Shamsuddeen Hassan Muhammad, Seid Muhie Yimam, Faisal Muhammad Adam...
+- **ArXiv ID**: [2612.48503v1](https://arxiv.org/abs/2612.48503v1)
+- **作者**: Li Pang, Suyuan Liu, Deyu Meng, Xiangyong Cao
+- **发布时间**: 2026-12-30
+- **分类**: cs.CV
+- **PDF**: [https://arxiv.org/pdf/2612.48503v1](https://arxiv.org/pdf/2612.48503v1)
+- **相关度评分**: 10/10
+
+#### 英文摘要
+
+Hyperspectral image (HSI) restoration aims to recover spatial structures and spectrally faithful signatures from measurements affected by noise, missing observations, and spatial degradation. Existing supervised methods often generalize poorly across sensors and corruption distributions, while model-based approaches rely heavily on manually designed priors with limited expressive ability. Diffusion-based HSI restoration provides a promising alternative, but existing methods remain limited in modeling complex hyperspectral corruption and in fully exploiting the regularization imposed by diffusion sampling and HSI-specific priors. To address these limitations, we propose VITTA, a self-supervised variational diffusion framework with temporal Tucker modeling for HSI restoration. Specifically, VITTA couples a likelihood step and a prior step within the reverse diffusion process. In the likelihood step, a two-factor probabilistic model characterizes complex HSI corruption, and the inferred non-Gaussian uncertainty is projected into Gaussian observation channels to provide reliability-aware measurement conditioning. Complementarily, the prior step employs a Temporal Tucker Prior Module to estimate the clean endpoint under joint spatial, spectral, and reverse-step regularization. The resulting likelihood and prior information are then integrated through reliability-guided conditional diffusion sampling to progressively restore the HSI. Theoretically, we establish moment-preserving approximation guarantees and recursive error bounds, verifying the feasibility of the proposed progressive recovery process. Extensive experiments demonstrate that our proposed method outperforms state-of-the-art methods on various tasks including HSI denoising, band completion and pansharpening. Code is available at https://github.com/LiPang/VITTA
+
+#### 深度分析（中文）
+
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 3fb3a8c5-8c
+
+---
+
+### 13. "No Errors Found": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors
+
+- **ArXiv ID**: [2612.48673v1](https://arxiv.org/abs/2612.48673v1)
+- **作者**: Nahid Hossain, Md Faisal Kabir
 - **发布时间**: 2026-12-30
 - **分类**: cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.46969v1](https://arxiv.org/pdf/2612.46969v1)
+- **PDF**: [https://arxiv.org/pdf/2612.48673v1](https://arxiv.org/pdf/2612.48673v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Most African languages have little or no text in web corpora. Where there is text, the pages are few, spread over many small websites, and often mislabelled by the language identification (LID) models used to build general crawls. To address this, we invited speakers of African languages to provide the addresses of websites that publish in their languages. Sixty-seven contributors from 18 countries supplied 737 URLs, and Common Crawl used 686 of them as seeds, returning an index of 28.75M pages on the hosts that the seed hosts link to. After filtering on URL metadata, we labelled the fetched pages with two LID models, AfroLID and GlotLID, and the language recorded for the seed site, and kept 65,730 African-language documents (AfriCC-Seed). Of the seeded documents that survive deduplication, 99.1% match no document in five public web corpora, but they are only 0.2% of our tokens, and several of the rarer seeded languages gave no document at all. To reach a usable size, we combine AfriCC-Seed with the African portions of FineWeb-2, MADLAD-400, HPLT-v2, WURA and GlotCC-v1, and pass all six through one GlotLID re-check, one cleaner and one cross-source deduplication. The result, AfriCC, holds 17.63B Gemma-4 tokens in 254 African languages and varieties, but it is heavily skewed: Afrikaans and Swahili hold nearly half of the tokens and the 203 long-tail languages 1.2%. Our native-speaker review covers the first 622 documents, in nine languages. It finds the language label correct on 86.2% of them, but reviewers would keep only 56.3%. The label accuracy differs by source: 75.4% for FineWeb-2, our largest source, against more than 92% for MADLAD-400 and GlotCC-v1.
+Large language models (LLMs) are proposed as a second check for errors in clinical notes, and health systems that keep patient data on site need open-weight models. Benchmarks omit the author, signature and review status that accompany a note in deployment. In a controlled experiment, only an uninformative metadata header varied; text, task and model were fixed. Signal detection theory separated discrimination (telling erroneous from correct text) from the criterion (readiness to flag), and a factorial design separated verdict from reviewer. Across 19 open-weight configurations, 4,182 examination-derived texts and 2.55 million responses, approval made all 16 responsive configurations less willing to flag errors; suspected-error headers did the opposite. In 11 of 16, approval changed more decisions than identical reruns, which changed up to 15% even under greedy decoding. In the 10 discriminating configurations, approval raised the criterion by 0.18 (95% confidence interval 0.13 to 0.24) with discrimination statistically equivalent, and "no errors found" lowered sensitivity by 4.6 percentage points. Balanced accuracy rose slightly, so accuracy-based evaluation would reward the shift. The verdict, not the signature, drove it in free text, Fast Healthcare Interoperability Resources (FHIR), JavaScript Object Notation (JSON) and Health Level Seven (HL7) version 2 alike, even when attributed to software. Two obvious fixes fell short: the system message offered no isolation, and an ignore instruction removed only 42% of the approval shift. Shown a prior verdict, a detector is least vigilant where an error already passed one check, so upstream review verdicts should be withheld from it.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 27854378-04
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: cf4620b6-ee
 
 ---
 
-### 7. REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash
+### 14. AnthroVLA: Towards Human-Like Whole-Body Intelligence
 
-- **ArXiv ID**: [2612.46785v1](https://arxiv.org/abs/2612.46785v1)
-- **作者**: Yang Liu, Junhao Hu, Hongyan Chen, Huayi Jin, Canhui Chen...
-- **发布时间**: 2026-12-29
-- **分类**: cs.AI, cs.SE
-- **PDF**: [https://arxiv.org/pdf/2612.46785v1](https://arxiv.org/pdf/2612.46785v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critical path), driving per-task inference costs on frontier commercial APIs to $0.88-$5.12 per coding task. We present REDKNOT-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer and deployed on 8x Huawei Ascend 950DT NPU clusters to achieve ultra-low multi-agent inference cost without sacrificing accuracy.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c4dcd43b-a3
-
----
-
-### 8. Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling
-
-- **ArXiv ID**: [2612.46670v1](https://arxiv.org/abs/2612.46670v1)
-- **作者**: Jiayuan Zhang, Zhangcheng Wang, Kaiquan Chen, Juncheng Hu, Zhenji Li...
-- **发布时间**: 2026-12-29
-- **分类**: cs.AI, cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.46670v1](https://arxiv.org/pdf/2612.46670v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: cd1d34be-c3
-
----
-
-### 9. VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds
-
-- **ArXiv ID**: [2612.46643v1](https://arxiv.org/abs/2612.46643v1)
-- **作者**: Zhengyuan Lin, Xiaojie Xu, Zhen Li, Yufei Zheng, Runyi Li...
-- **发布时间**: 2026-12-29
-- **分类**: cs.AI, cs.CV, cs.GR
-- **PDF**: [https://arxiv.org/pdf/2612.46643v1](https://arxiv.org/pdf/2612.46643v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 8b525737-15
-
----
-
-### 10. RegICL: In-Context Robot Learning with Region-Level Retrieval
-
-- **ArXiv ID**: [2612.46574v1](https://arxiv.org/abs/2612.46574v1)
-- **作者**: Ningwei Bai, Zonghao Yan, Jiarui Li, Liuhaichen Yang, Bojun Long...
-- **发布时间**: 2026-12-29
+- **ArXiv ID**: [2612.49157v1](https://arxiv.org/abs/2612.49157v1)
+- **作者**: Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu...
+- **发布时间**: 2026-12-31
 - **分类**: cs.RO, cs.AI, cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.46574v1](https://arxiv.org/pdf/2612.46574v1)
+- **PDF**: [https://arxiv.org/pdf/2612.49157v1](https://arxiv.org/pdf/2612.49157v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-In-context robot policies adapt to new tasks by conditioning on retrieved demonstrations, without parameter updates. Whole-image retrieval, however, does not indicate which object to manipulate or where it is. We present RegICL, which adds object bounding boxes to a retrieval-augmented vision-language-action policy in two ways: box-aware retrieval ranks demonstrations by image and box distance, and text boxes give the object locations in the policy input. We evaluate on held-out tasks in LIBERO and in position-randomised scenes with duplicate targets and similar distractors. With ground-truth boxes, RegICL raises success over an image-only baseline from 1.9% to 15.5% in scenes with seven or eight objects and from 10.0% to 24.3% in scenes with four. Text boxes bring most of this gain, and box-aware retrieval helps the policy contact the correct object first. RegICL outperforms fine-tuning only in the more cluttered scenes, and boxes do not improve success in fixed layouts.
+Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: de1feee5-bd
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: c4540f69-09
 
 ---
 
-### 11. PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
+### 15. Weight-Space 3D Object Localization on Real-World NeRFs
 
-- **ArXiv ID**: [2612.47191v1](https://arxiv.org/abs/2612.47191v1)
-- **作者**: Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu, Haitian Zheng...
-- **发布时间**: 2026-12-30
-- **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.47191v1](https://arxiv.org/pdf/2612.47191v1)
+- **ArXiv ID**: [2612.49149v1](https://arxiv.org/abs/2612.49149v1)
+- **作者**: Azeez Abdikarim, Simon Matern, Olaf Hellwich
+- **发布时间**: 2026-12-31
+- **分类**: cs.CV, cs.LG
+- **PDF**: [https://arxiv.org/pdf/2612.49149v1](https://arxiv.org/pdf/2612.49149v1)
 - **相关度评分**: 10/10
 
 #### 英文摘要
 
-Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/
+We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron scenes. Our best supervised weight-space reader encodes each feature plane with a separate ImageNet-initialized ResNet-50, concatenates the three embeddings with a class "query", and predicts the box with a single head. Across three seeds it reaches $0.301\pm0.002$ mean 3D IoU on 2,514 test scenes, with 60.2% of predictions above 0.25 IoU and 14.4% above 0.50. We compare this direct readout with two ways of using the fitted field itself. Render-and-detect runs MediaPipe, the image-based 3D detector released with Objectron, on 2 to 32 rendered views. On the 1,288 test scenes in the four supported categories, our reader takes 11.5 ms per scene. At four views, render-and-detect achieves higher mean 3D IoU (0.351 versus 0.301) but takes 450 ms, 39 times as long as reading the planes. At 32 views it takes about 3 s. At every view budget we test, our reader places more boxes above 0.25 IoU than render-and-detect, though fewer above 0.50. Query-and-detect instead samples the field's density on a dense grid and trains a PointNet to localize the object from those points. Our reader beats PointNet on every accuracy metric at a similar speed. The field's MLP weights also support localization, although adding an MLP reader to a shared plane encoder yields little change in mean IoU. These results quantify the tradeoff between fast localization from stored feature planes and tighter boxes from rendered views.
 
 #### 深度分析（中文）
 
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 9da20657-b3
-
----
-
-### 12. Imagine a World with an Evolving Panoramic Memory
-
-- **ArXiv ID**: [2612.47188v1](https://arxiv.org/abs/2612.47188v1)
-- **作者**: Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao, Anpei Chen
-- **发布时间**: 2026-12-30
-- **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.47188v1](https://arxiv.org/pdf/2612.47188v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearance context. The same reconstruction model converts the panoramic memory into an explorable 3D Gaussian scene in a feed-forward pass. Experiments demonstrate improved novel-view quality and scene coverage, and correction of generated content when new observations arrive.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: b7748812-c3
-
----
-
-### 13. WorldBind: Surfel-Anchored Memory for Persistent World Generation
-
-- **ArXiv ID**: [2612.47186v1](https://arxiv.org/abs/2612.47186v1)
-- **作者**: Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu, Menghan Xia...
-- **发布时间**: 2026-12-30
-- **分类**: cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.47186v1](https://arxiv.org/pdf/2612.47186v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe textures. Rather than relying on metric 3D alignment, our approach tracks surface correspondences in 2D space, updates 3D surfel geometry only when multi-view rays are consistent, and anchors appearance to trusted earlier keyframes, which are backward-warped through surfel depth to synthesize geometrically aligned conditioning views. Across controlled memory corruptions, multi-cycle revisits, and long-horizon roaming benchmarks, WorldBind suppresses closed-loop drift, maintains a compact memory footprint, and outperforms existing explicit 3D and retrieval-based systems.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: d259fe06-57
-
----
-
-### 14. PixelWorld: Physically Consistent Video Generation with Pixel Programming
-
-- **ArXiv ID**: [2612.47147v1](https://arxiv.org/abs/2612.47147v1)
-- **作者**: Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi...
-- **发布时间**: 2026-12-30
-- **分类**: cs.AI, cs.CV
-- **PDF**: [https://arxiv.org/pdf/2612.47147v1](https://arxiv.org/pdf/2612.47147v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: 1f1ee36d-05
-
----
-
-### 15. Grounding Video Understanding in 4D Motion Evidence
-
-- **ArXiv ID**: [2612.47136v1](https://arxiv.org/abs/2612.47136v1)
-- **作者**: Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, Jiarui Yao...
-- **发布时间**: 2026-12-30
-- **分类**: cs.CV, cs.AI, cs.CL
-- **PDF**: [https://arxiv.org/pdf/2612.47136v1](https://arxiv.org/pdf/2612.47136v1)
-- **相关度评分**: 10/10
-
-#### 英文摘要
-
-Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/
-
-#### 深度分析（中文）
-
-LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: a0a7cb47-60
+LLM 调用失败: litellm.AuthenticationError: AuthenticationError: DeepseekException - Authentication Fails, Your api key: ****e78f is invalid (request_id: b15291e9-8e
 
 ---
